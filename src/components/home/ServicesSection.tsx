@@ -10,7 +10,7 @@ export function ServicesSection() {
     const { ref, isIntersecting } = useIntersectionObserver({ threshold: 0.1 });
 
     return (
-        <section id="servicos" className="py-12 md:py-24 bg-background-base relative z-10">
+        <section id="servicos" className="scroll-mt-8 md:scroll-mt-0 py-12 md:py-24 bg-background-base relative z-10">
             <div className="layout-container">
                 {/* Section Header */}
                 <div

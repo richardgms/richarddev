@@ -25,7 +25,7 @@ export function HeroSection() {
                         {/* Headline */}
                         <h1 className="font-display font-extrabold text-white tracking-[-0.04em] leading-[0.9] text-5xl md:text-6xl lg:text-7xl xl:text-[110px]">
                             <span className="block font-secondary italic font-medium tracking-[-0.01em] leading-[1.1] text-text-secondary text-[0.42em] mb-3.5">
-                                Design premium de alta conversão —
+                                Design premium de alta conversão&nbsp;—
                             </span>
                             Sites que
                             <br />
