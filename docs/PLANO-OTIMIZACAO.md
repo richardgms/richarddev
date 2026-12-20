@@ -201,7 +201,24 @@ Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. 
 - Decisão do Richard: atendimento em todo o Brasil, à distância, em destaque; base citada só como Paraíba, sem cidade, no texto e no JSON-LD.
 - Topo com "Atendo todo o Brasil, à distância" também no celular (antes, o local só aparecia no computador). Nova dúvida "Você atende fora da Paraíba?", incluída no FAQPage.
 - Ajustes de celular do teste visual resolvidos: etiqueta de Serviços a 23 px do cabeçalho e travessão preso à palavra anterior.
-- Conferido no build local em 412 px (celular simulado) e 1440 px: menu, nova dúvida, JSON-LD, sem estouro lateral nem erro de JavaScript. Ainda não publicado.
+- Conferido no build local em 412 px (celular simulado) e 1440 px: menu, nova dúvida, JSON-LD, sem estouro lateral nem erro de JavaScript.
+- Publicado em 2026-12-20 pelo PR #9 (`8692504`), com ok do Richard. No site no ar: frase do topo, base na Paraíba, sem João Pessoa no HTML, quatro dúvidas no FAQPage e endereço só com estado; home, privacidade, sitemap, robots e imagem com HTTP 200, URL inexistente com 404 e sem noindex.
+- Instabilidade da Netlify antes da publicação: por volta de 16h45–16h48 (horário de Brasília), home, privacidade e imagem estática alternaram HTTP 500 (`Cache-Status: fwd-status=500`) no site no ar e na prévia, sem relação com o PR, que ainda não estava publicado. A página de status da Netlify dizia "All Systems Operational", e o site de controle não falhou. Antes do merge, 100 requisições seguidas responderam 200. Causa não confirmada; voltar a checar se reaparecer.
+- Pendente: o build do Next 16.4.2 parou duas vezes com aviso de vulnerabilidade e passou ao repetir. `npm audit` confirmou 2 alertas moderados (next até 16.4.4 e semver), sem alto ou crítico. Atualizar em PR separado, com prévia (feito localmente na subseção abaixo, 2026-12-20).
+
+### Atualização de segurança do Next.js — 2026-12-20
+
+- `next` e `eslint-config-next` atualizados de `16.4.2` para `16.5.3` (versão estável mais recente da linha 16, lançada em 2026-12-17, incluindo as correções de segurança de novembro e dezembro de 2026). O `sharp` subiu para `0.35.6`, trazendo `semver` `7.8.6` em produção.
+- `npm audit --omit=dev`: de 2 alertas moderados (`next` e `semver`) para **0 vulnerabilidades** em produção. No `npm audit` completo (só ferramentas de lint/dev), restam 9 alertas fora do site publicado (1 crítico em `cross-spawn` via `eslint` e 8 moderados em `minimatch`, `typescript-eslint`/`@typescript-eslint/*` e cópias de dev do `semver`). Não foi usado `npm audit fix --force`.
+- `npm run lint -- src`: passou sem erros nem avisos.
+- `npm run build`: passou de primeira com Next.js 16.5.3 (Turbopack), sem `SecurityFatalError`, com TypeScript ok e 9 páginas estáticas geradas.
+- Conferência no servidor local (`next start`):
+  - Home, `/privacidade`, `/sitemap.xml` e `/robots.txt` com HTTP 200, sem `X-Powered-By`, sem `X-Robots-Tag` e com CSP; URL inexistente com HTTP 404.
+  - Home com H1 único, canonical correto, "todo o Brasil" e "Paraíba" presentes e sem "João Pessoa". JSON-LD com `Person`, `ProfessionalService`, `WebSite` e `FAQPage` válidos; 4 dúvidas conferem com o texto visível da página; endereço só com `PB` / `BR`.
+  - `/privacidade` com H1 único, canonical e Open Graph próprios e os cinco links do menu apontando para `/#...` (clique real em Dúvidas levou para `/#faq`).
+  - Sitemap com as duas URLs e sem `lastmod`; `robots.txt` liberando `/` e indicando o sitemap.
+  - Playwright CLI (1440×900 e 412×915): sem estouro lateral na home nem em `/privacidade`, sem imagem quebrada, menu do celular abre e fecha, última dúvida do FAQ abre e 0 erros/avisos no console.
+- Pendente: aguarda ok do Richard para push e abertura do PR (incluindo o commit de docs `8806dd7`), conferir a prévia da Netlify e depois pedir ok separado para o merge.
 
 ### Próximos acompanhamentos
 
