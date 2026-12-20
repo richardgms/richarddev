@@ -165,7 +165,7 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 
 PR #7 mesclado no `main` (`5bb4633`) com ok do Richard. Conferido em `https://richardgomes.com.br`: home, privacidade, sitemap, robots e imagem de compartilhamento com HTTP 200 e sem noindex; URL inexistente com 404; HTTP e www com 301; sitemap com as duas páginas; metadados próprios da privacidade. Cliques nos cinco itens do menu a partir da privacidade testados no site publicado com o Playwright CLI.
 
-Próximo passo: item 2 abaixo (decidir o cadastro no Bing; Search Console lido em 2026-12-20).
+Próximo passo: item 2 abaixo (sitemap e primeiros dados do Bing; Search Console lido em 2026-12-20).
 
 ### Linha de base do Search Console — 2026-12-20
 
@@ -189,15 +189,17 @@ Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. 
 
 ### Situação no Bing — 2026-12-20
 
-- Bing Webmaster Tools: primeiro acesso com a conta Google profissional, com ok do Richard. O painel abriu na tela de boas-vindas, sem nenhum site cadastrado. Nada foi adicionado nem importado.
+- Bing Webmaster Tools: primeiro acesso com a conta Google profissional, com ok do Richard. O painel abriu na tela de boas-vindas, sem nenhum site cadastrado.
 - Busca pública por `richardgomes.com.br`: a home é o primeiro resultado, com título e descrição corretos. Portanto, está no índice do Bing mesmo sem cadastro. A busca foi feita em sessão logada, e a posição pode variar.
 - A consulta `site:` não carregou de forma legível; a quantidade de páginas indexadas no Bing não foi medida.
-- Cadastrar o site (importar do Search Console ou adicionar manualmente) depende de ok específico.
+- Cadastro feito no mesmo dia, com ok do Richard: `https://richardgomes.com.br/` importado do Search Console. O acesso concedido ao Bing é só de leitura (`webmasters.readonly`); ele o usa para revalidar a propriedade e atualizar sitemaps, e pode ser revogado na conta Google.
+- Conferido ao reabrir o painel: site presente, dados em processamento (até 48 horas segundo o Bing), nenhum sitemap na lista. Enviar o sitemap depende de ok específico.
+- O painel tem um relatório "AI Performance" (beta), a consultar quando houver dados, junto com a linha de base de menções em IAs.
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
-2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, o site aparece na busca, mas não está cadastrado no painel; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
+2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site cadastrado em 2026-12-20, falta enviar o sitemap e ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
 3. Conteúdo: confirmar atendimento remoto/área atendida antes de explicitar alcance; revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
