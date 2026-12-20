@@ -137,7 +137,7 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 | ID | Prioridade | Ação | Estado |
 |---|---|---|---|
 | GEO1 | Baixa | Sitemap com home e privacidade; omitir lastmod até existir data real de revisão, sem fragmentos | Implementado; XML validado no build servido por HTTP |
-| GEO2 | Média | Navegação global aponta para `/#...`, funcionando também em privacidade | Implementado; links do HTML resolvem para IDs existentes na home; clique visual não testado |
+| GEO2 | Média | Navegação global aponta para `/#...`, funcionando também em privacidade | Implementado; cliques reais validados no computador e no celular em 2026-12-20 |
 | GEO3 | Baixa | Metadados sociais de privacidade descrevem essa rota e preservam a imagem | Implementado; Open Graph e Twitter conferidos no HTML servido |
 | GEO4 | Documentação | Retirar do plano e comentário a alegação não comprovada de que FAQPage garante vantagem em IA | Corrigido |
 
@@ -151,6 +151,15 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 - Conector de navegador indisponível nesta sessão; não foi possível validar DOM hidratado, interação visual ou layout mobile por ele. Não foram instalados navegador ou dependências de automação adicionais.
 - Não foram consultados nesta rodada os painéis de Search Console/Bing, analytics, perfis comerciais ou logs da Netlify. O registro de Search Console de 20/10 é histórico, não uma conferência atual.
 - Não houve teste de recomendações em contas de ChatGPT, Claude, Perplexity ou Copilot; não há linha de base de citações e não se afirma ganho de visibilidade.
+
+### Teste visual da prévia do PR #7 — 2026-12-20
+
+- Computador (Chrome): os cinco itens do menu chegam à seção certa a partir de `/privacidade` e da home. Logo, links Portfólio e Privacidade do rodapé e abertura do FAQ funcionam. Sem imagem quebrada nem estouro lateral na home; nenhum erro de JavaScript no console.
+- Metadados de compartilhamento das duas páginas, sitemap com duas URLs, 404 e JSON-LD conferidos na prévia; as três respostas do FAQPage correspondem ao texto da página.
+- Celular (Galaxy S23 Ultra, Chrome, toques reais por USB): menu abre, fecha no X e fecha ao escolher um item; os cinco itens chegam à seção certa a partir das duas páginas; FAQ abre. Rolagem com média de 16,7 a 18,4 ms por quadro e um único quadro acima de 50 ms. Sem estouro lateral na home.
+- A barra cinza no rodapé da prévia é a ferramenta da Netlify, bloqueada pela CSP do site. Ela cobre o link Privacidade na prévia e não existe em produção.
+- Não medido: fluidez da rolagem no computador (a janela do Chrome estava limitada a 1 quadro por segundo).
+- Ajustes visuais menores, sem bloquear a publicação: no celular, o cabeçalho encosta na etiqueta "02 O que eu faço" ao abrir Serviços, e o travessão de "Design premium de alta conversão —" cai sozinho na segunda linha.
 
 ### Próximos acompanhamentos
 
