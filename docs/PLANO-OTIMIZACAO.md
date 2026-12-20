@@ -201,7 +201,10 @@ Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. 
 - Decisão do Richard: atendimento em todo o Brasil, à distância, em destaque; base citada só como Paraíba, sem cidade, no texto e no JSON-LD.
 - Topo com "Atendo todo o Brasil, à distância" também no celular (antes, o local só aparecia no computador). Nova dúvida "Você atende fora da Paraíba?", incluída no FAQPage.
 - Ajustes de celular do teste visual resolvidos: etiqueta de Serviços a 23 px do cabeçalho e travessão preso à palavra anterior.
-- Conferido no build local em 412 px (celular simulado) e 1440 px: menu, nova dúvida, JSON-LD, sem estouro lateral nem erro de JavaScript. Ainda não publicado.
+- Conferido no build local em 412 px (celular simulado) e 1440 px: menu, nova dúvida, JSON-LD, sem estouro lateral nem erro de JavaScript.
+- Publicado em 2026-12-20 pelo PR #9 (`8692504`), com ok do Richard. No site no ar: frase do topo, base na Paraíba, sem João Pessoa no HTML, quatro dúvidas no FAQPage e endereço só com estado; home, privacidade, sitemap, robots e imagem com HTTP 200, URL inexistente com 404 e sem noindex.
+- Instabilidade da Netlify antes da publicação: por volta de 16h45–16h48 (horário de Brasília), home, privacidade e imagem estática alternaram HTTP 500 (`Cache-Status: fwd-status=500`) no site no ar e na prévia, sem relação com o PR, que ainda não estava publicado. A página de status da Netlify dizia "All Systems Operational", e o site de controle não falhou. Antes do merge, 100 requisições seguidas responderam 200. Causa não confirmada; voltar a checar se reaparecer.
+- Pendente: o build do Next 16.4.2 parou duas vezes com aviso de vulnerabilidade e passou ao repetir. `npm audit` confirmou 2 alertas moderados (next até 16.4.4 e semver), sem alto ou crítico. Atualizar em PR separado, com prévia.
 
 ### Próximos acompanhamentos
 
