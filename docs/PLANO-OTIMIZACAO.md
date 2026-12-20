@@ -161,9 +161,15 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 - Não medido: fluidez da rolagem no computador (a janela do Chrome estava limitada a 1 quadro por segundo).
 - Ajustes visuais menores, sem bloquear a publicação: no celular, o cabeçalho encosta na etiqueta "02 O que eu faço" ao abrir Serviços, e o travessão de "Design premium de alta conversão —" cai sozinho na segunda linha.
 
+### Publicação — 2026-12-20
+
+PR #7 mesclado no `main` (`5bb4633`) com ok do Richard. Conferido em `https://richardgomes.com.br`: home, privacidade, sitemap, robots e imagem de compartilhamento com HTTP 200 e sem noindex; URL inexistente com 404; HTTP e www com 301; sitemap com as duas páginas; metadados próprios da privacidade. Cliques nos cinco itens do menu a partir da privacidade testados no site publicado com o Playwright CLI.
+
+Próximo passo: item 2 abaixo (Search Console e Bing).
+
 ### Próximos acompanhamentos
 
-1. Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
+1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
 2. Nos painéis: conferir cobertura/indexação e sitemap no Google/Bing, com atenção à home comercial; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
 3. Conteúdo: confirmar atendimento remoto/área atendida antes de explicitar alcance; revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
