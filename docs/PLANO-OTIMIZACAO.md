@@ -196,11 +196,18 @@ Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. 
 - Conferido ao reabrir o painel: site presente, dados em processamento (até 48 horas segundo o Bing). O sitemap não veio na importação; foi enviado à mão no mesmo dia, com ok do Richard, e lido com sucesso: 2 URLs descobertas.
 - O painel tem um relatório "AI Performance" (beta), a consultar quando houver dados, junto com a linha de base de menções em IAs.
 
+### Conteúdo: área de atendimento — 2026-12-20
+
+- Decisão do Richard: atendimento em todo o Brasil, à distância, em destaque; base citada só como Paraíba, sem cidade, no texto e no JSON-LD.
+- Topo com "Atendo todo o Brasil, à distância" também no celular (antes, o local só aparecia no computador). Nova dúvida "Você atende fora da Paraíba?", incluída no FAQPage.
+- Ajustes de celular do teste visual resolvidos: etiqueta de Serviços a 23 px do cabeçalho e travessão preso à palavra anterior.
+- Conferido no build local em 412 px (celular simulado) e 1440 px: menu, nova dúvida, JSON-LD, sem estouro lateral nem erro de JavaScript. Ainda não publicado.
+
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
 2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site e sitemap cadastrados em 2026-12-20, falta ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
-3. Conteúdo: confirmar atendimento remoto/área atendida antes de explicitar alcance; revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
+3. Conteúdo: área de atendimento resolvida em 2026-12-20 (seção acima); falta revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
 
