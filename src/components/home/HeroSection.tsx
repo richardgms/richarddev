@@ -25,7 +25,7 @@ export function HeroSection() {
                         {/* Headline */}
                         <h1 className="font-display font-extrabold text-white tracking-[-0.04em] leading-[0.9] text-5xl md:text-6xl lg:text-7xl xl:text-[110px]">
                             <span className="block font-secondary italic font-medium tracking-[-0.01em] leading-[1.1] text-text-secondary text-[0.42em] mb-3.5">
-                                Design premium de alta conversão —
+                                Design premium de alta conversão&nbsp;—
                             </span>
                             Sites que
                             <br />
@@ -63,6 +63,12 @@ export function HeroSection() {
                                 </svg>
                             </a>
                         </div>
+
+                        {/* Área de atendimento: visível também no celular, onde o ticker não aparece */}
+                        <p className="flex items-center gap-2.5 text-sm md:text-base text-text-secondary m-0">
+                            <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-brand shadow-[0_0_8px_var(--color-brand)]" aria-hidden="true" />
+                            <span>Atendo <span className="font-medium text-white">todo o Brasil</span>, à distância</span>
+                        </p>
                     </div>
 
                     {/* Portrait column */}
@@ -117,7 +123,7 @@ export function HeroSection() {
                     <span className="hidden lg:inline">SEO técnico</span>
                     <span className="text-white/20 hidden lg:inline">/</span>
                     <span className="hidden lg:inline">Automações com IA</span>
-                    <span className="ml-auto text-brand-light">JOÃO PESSOA · PB · BRASIL</span>
+                    <span className="ml-auto text-brand-light">BASE NA PARAÍBA · BRASIL</span>
                 </div>
             </div>
 

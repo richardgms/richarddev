@@ -27,7 +27,6 @@ const data = {
       founder: { '@id': `${SITE}/#richard` },
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'João Pessoa',
         addressRegion: 'PB',
         addressCountry: 'BR',
       },

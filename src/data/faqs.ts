@@ -12,5 +12,9 @@ export const faqs = [
   {
     question: 'O site funciona no celular?',
     answer: 'Sim! Todos os projetos são desenvolvidos com a metodologia <strong>"Mobile First"</strong>, garantindo que fiquem perfeitos, rápidos e responsivos em absolutamente qualquer marca ou tamanho de tela.'
+  },
+  {
+    question: 'Você atende fora da Paraíba?',
+    answer: 'Sim! Atendo <strong>todo o Brasil</strong>, à distância. Combinamos tudo pelo <strong>WhatsApp</strong>, do orçamento à entrega do site.'
   }
 ];
