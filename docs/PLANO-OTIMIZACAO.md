@@ -165,12 +165,32 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 
 PR #7 mesclado no `main` (`5bb4633`) com ok do Richard. Conferido em `https://richardgomes.com.br`: home, privacidade, sitemap, robots e imagem de compartilhamento com HTTP 200 e sem noindex; URL inexistente com 404; HTTP e www com 301; sitemap com as duas páginas; metadados próprios da privacidade. Cliques nos cinco itens do menu a partir da privacidade testados no site publicado com o Playwright CLI.
 
-Próximo passo: item 2 abaixo (Search Console e Bing).
+Próximo passo: item 2 abaixo (Bing; Search Console lido em 2026-12-20).
+
+### Linha de base do Search Console — 2026-12-20
+
+Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. Propriedade de domínio, pesquisa Web. Filtro de 3 meses, com dados de 2026-10-19 a 2026-12-18.
+
+| Medida | Cliques | Impressões | CTR | Posição média |
+|---|---|---|---|---|
+| Total (tudo na home) | 3 | 38 | 7,9% | 4,4 |
+| Celular | 2 | 16 | 12,5% | 5,4 |
+| Computador | 1 | 22 | 4,5% | 3,6 |
+| Brasil | 3 | 34 | 8,8% | 4,3 |
+| Consulta "richard gomes" | 0 | 4 | 0% | 8,5 |
+
+- Consultas: "richard gomes" é a única listada. As outras 34 impressões e os 3 cliques não têm consulta visível no relatório; não dá para saber quais buscas foram.
+- Home: indexada, HTTPS válido, último rastreamento em 2026-12-04 pelo Googlebot de celular.
+- `/privacidade`: não indexada; o Google ainda não reconhece a URL.
+- Sitemap: enviado em 2026-10-20, última leitura em 2026-12-09, processado, 1 página. A versão com duas páginas foi publicada em 2026-12-20 e ainda não foi lida.
+- Relatório de indexação (atualizado em 2026-12-13): 1 página indexada e 1 não indexada, `http://richardgomes.com.br/`, por redirecionar para HTTPS. É o comportamento esperado.
+- Ações manuais e problemas de segurança: nenhum.
+- Limite: 38 impressões em dois meses é pouco para concluir sobre posição, CTR ou dispositivo. Serve como ponto de partida para comparação.
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
-2. Nos painéis: conferir cobertura/indexação e sitemap no Google/Bing, com atenção à home comercial; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
+2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo e consultar o Bing; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
 3. Conteúdo: confirmar atendimento remoto/área atendida antes de explicitar alcance; revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
