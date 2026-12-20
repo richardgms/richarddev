@@ -63,6 +63,12 @@ export function HeroSection() {
                                 </svg>
                             </a>
                         </div>
+
+                        {/* Área de atendimento: visível também no celular, onde o ticker não aparece */}
+                        <p className="flex items-center gap-2.5 text-sm md:text-base text-text-secondary m-0">
+                            <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-brand shadow-[0_0_8px_var(--color-brand)]" aria-hidden="true" />
+                            <span>Atendo <span className="font-medium text-white">todo o Brasil</span>, à distância</span>
+                        </p>
                     </div>
 
                     {/* Portrait column */}
@@ -117,7 +123,7 @@ export function HeroSection() {
                     <span className="hidden lg:inline">SEO técnico</span>
                     <span className="text-white/20 hidden lg:inline">/</span>
                     <span className="hidden lg:inline">Automações com IA</span>
-                    <span className="ml-auto text-brand-light">JOÃO PESSOA · PB · BRASIL</span>
+                    <span className="ml-auto text-brand-light">BASE NA PARAÍBA · BRASIL</span>
                 </div>
             </div>
 
