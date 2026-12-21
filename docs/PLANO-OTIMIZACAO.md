@@ -218,13 +218,22 @@ Consulta somente de leitura; nada foi enviado, solicitado ou alterado na conta. 
   - `/privacidade` com H1 único, canonical e Open Graph próprios e os cinco links do menu apontando para `/#...` (clique real em Dúvidas levou para `/#faq`).
   - Sitemap com as duas URLs e sem `lastmod`; `robots.txt` liberando `/` e indicando o sitemap.
   - Playwright CLI (1440×900 e 412×915): sem estouro lateral na home nem em `/privacidade`, sem imagem quebrada, menu do celular abre e fecha, última dúvida do FAQ abre e 0 erros/avisos no console.
-- Pendente: aguarda ok do Richard para push e abertura do PR (incluindo o commit de docs `8806dd7`), conferir a prévia da Netlify e depois pedir ok separado para o merge.
+- Publicado em 2026-12-20 pelo PR #10 (`0a64b2b`, incluindo o commit de docs `8806dd7` do PR #9) e conferido em `https://richardgomes.com.br`: 14/14 chunks JS iguais aos de `deploy-preview-10`; `/`, `/privacidade`, `/sitemap.xml`, `/robots.txt` e `og-image.png` com HTTP 200; URL inexistente com HTTP 404 real; `http` e `www` com 301; sem `noindex` e sem `X-Powered-By`; CSP ativa; JSON-LD válido com 4 dúvidas iguais às visíveis e endereço só com `PB` / `BR`; computador (1440 px) e celular (412 px) sem estouro lateral, sem imagem quebrada, menu/FAQ/navegação de `/privacidade` funcionando e 0 erros no console. `npm audit --omit=dev`: 0 vulnerabilidades em produção (permanecem os 9 alertas só em ferramentas de dev/lint).
+
+### Conteúdo: revisão das 4 alegações — 2026-12-20
+
+Decisões do Richard sobre as 4 afirmações listadas na revisão de conteúdo:
+
+- **"leads qualificados todos os dias" (topo):** alterado em `HeroSection.tsx` para *"receba contatos qualificados direto no seu WhatsApp"*, evitando prometer frequência diária que depende também de divulgação e oferta do cliente.
+- **"Satisfação garantida" (faixa do topo):** mantido como está. Richard confirmou que se refere à satisfação com o visual e com a entrega do combinado, não a garantia de vendas ou resultados.
+- **"+30 projetos entregues" (foto do topo):** mantido como está. Richard confirmou mais de 30 projetos entregues no total (apenas 6 estão exibidos no portfólio do site).
+- **"81% Pesquisam no Google" (seção de problemas):** alterado em `ProblemSolutionSection.tsx` para *"Seu Cliente Pesquisa no Google"* e texto sem percentual sem fonte/data (*"Antes de comprar, muita gente já procurou no Google. Se você não está lá, ele acaba comprando do concorrente."*).
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
 2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site e sitemap cadastrados em 2026-12-20, falta ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
-3. Conteúdo: área de atendimento resolvida em 2026-12-20 (seção acima); falta revisar alegações de leads diários, satisfação garantida, quantidade de projetos e estatística de 81% com evidências. Criar casos detalhados só com dados reais e autorização do cliente.
+3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações decidida em 2026-12-20 (seção acima, pronta para PR). Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
 
