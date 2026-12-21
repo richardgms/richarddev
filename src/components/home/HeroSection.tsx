@@ -36,7 +36,7 @@ export function HeroSection() {
 
                         {/* Deck */}
                         <p className="font-secondary italic font-light text-base md:text-lg leading-[1.55] text-text-secondary max-w-[460px] m-0">
-                            Desenvolvo <span className="font-medium text-white">landing pages sofisticadas</span>, <span className="font-medium text-white">sites institucionais de alto padrão</span> e <span className="font-medium text-white">automações integradas</span>. Posicione sua marca com autoridade e atraia <span className="font-medium text-white">leads qualificados</span> todos os dias direto no seu <span className="font-medium text-white">WhatsApp</span>.
+                            Desenvolvo <span className="font-medium text-white">landing pages sofisticadas</span>, <span className="font-medium text-white">sites institucionais de alto padrão</span> e <span className="font-medium text-white">automações integradas</span>. Posicione sua marca com autoridade e receba <span className="font-medium text-white">contatos qualificados</span> direto no seu <span className="font-medium text-white">WhatsApp</span>.
                         </p>
 
                         {/* CTAs */}
