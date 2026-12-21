@@ -228,12 +228,13 @@ Decisões do Richard sobre as 4 afirmações listadas na revisão de conteúdo:
 - **"Satisfação garantida" (faixa do topo):** mantido como está. Richard confirmou que se refere à satisfação com o visual e com a entrega do combinado, não a garantia de vendas ou resultados.
 - **"+30 projetos entregues" (foto do topo):** mantido como está. Richard confirmou mais de 30 projetos entregues no total (apenas 6 estão exibidos no portfólio do site).
 - **"81% Pesquisam no Google" (seção de problemas):** alterado em `ProblemSolutionSection.tsx` para *"Seu Cliente Pesquisa no Google"* e texto sem percentual sem fonte/data (*"Antes de comprar, muita gente já procurou no Google. Se você não está lá, ele acaba comprando do concorrente."*).
+- Publicado em 2026-12-20 pelo PR #11 (`a11120c`, incluindo o registro de publicação do PR #10) e conferido em `https://richardgomes.com.br`: 9/9 chunks JS iguais aos de `deploy-preview-11`; `/`, `/privacidade`, `/sitemap.xml`, `/robots.txt` e `og-image.png` com HTTP 200; URL inexistente com HTTP 404 real; `http` e `www` com 301; sem `noindex` e sem `X-Powered-By`; CSP ativa; JSON-LD válido com 4 dúvidas iguais às visíveis e endereço só com `PB` / `BR`; computador (1440 px) e celular (412 px) com 9/9 imagens carregadas, sem estouro lateral, menu/FAQ funcionando e 0 erros no console.
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
 2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site e sitemap cadastrados em 2026-12-20, falta ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
-3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações decidida em 2026-12-20 (seção acima, pronta para PR). Criar casos detalhados só com dados reais e autorização do cliente.
+3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações publicada em 2026-12-20 (PR #11, `a11120c`). Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
 
