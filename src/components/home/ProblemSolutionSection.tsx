@@ -75,9 +75,9 @@ export function ProblemSolutionSection() {
                                 <path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16Zm8,200a8,8,0,0,1-8,8H80a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h96a8,8,0,0,1,8,8ZM140,60a12,12,0,1,1-12-12A12,12,0,0,1,140,60Z" />
                             </svg>
                         </div>
-                        <h3 className="text-xl font-bold text-white tracking-tight">81% Pesquisam no Google</h3>
+                        <h3 className="text-xl font-bold text-white tracking-tight">Seu Cliente Pesquisa no Google</h3>
                         <p className="text-[#a3aed0] leading-relaxed">
-                            Antes de comprar qualquer coisa, seu cliente já <span className="font-medium text-white">procurou no Google</span>. Se você não está lá, sem dúvida ele <span className="font-medium text-white">compra do concorrente</span>.
+                            Antes de comprar, muita gente já <span className="font-medium text-white">procurou no Google</span>. Se você não está lá, ele acaba <span className="font-medium text-white">comprando do concorrente</span>.
                         </p>
                     </SpotlightCard>
                 </div>
