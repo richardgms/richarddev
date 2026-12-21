@@ -228,14 +228,37 @@ Decisões do Richard sobre as 4 afirmações listadas na revisão de conteúdo:
 - **"Satisfação garantida" (faixa do topo):** mantido como está. Richard confirmou que se refere à satisfação com o visual e com a entrega do combinado, não a garantia de vendas ou resultados.
 - **"+30 projetos entregues" (foto do topo):** mantido como está. Richard confirmou mais de 30 projetos entregues no total (apenas 6 estão exibidos no portfólio do site).
 - **"81% Pesquisam no Google" (seção de problemas):** alterado em `ProblemSolutionSection.tsx` para *"Seu Cliente Pesquisa no Google"* e texto sem percentual sem fonte/data (*"Antes de comprar, muita gente já procurou no Google. Se você não está lá, ele acaba comprando do concorrente."*).
+- Publicado em 2026-12-20 pelo PR #11 (`a11120c`, incluindo o registro de publicação do PR #10) e conferido em `https://richardgomes.com.br`: 9/9 chunks JS iguais aos de `deploy-preview-11`; `/`, `/privacidade`, `/sitemap.xml`, `/robots.txt` e `og-image.png` com HTTP 200; URL inexistente com HTTP 404 real; `http` e `www` com 301; sem `noindex` e sem `X-Powered-By`; CSP ativa; JSON-LD válido com 4 dúvidas iguais às visíveis e endereço só com `PB` / `BR`; computador (1440 px) e celular (412 px) com 9/9 imagens carregadas, sem estouro lateral, menu/FAQ funcionando e 0 erros no console.
+
+### Linha de base de menções nas IAs — 2026-12-21
+
+Testes manuais feitos em contas novas/secundárias sem histórico do projeto, logo após a publicação dos PRs #9 e #11 (2026-12-20). Sem prints, nomes de concorrentes ou homônimos registrados aqui.
+
+- **Descoberta espontânea** (três pedidos no mesmo prompt, sem nome e sem URL: freelancers para landing page no Brasil, criação de site à distância para pequenas empresas e criador na Paraíba).
+- **Busca por marca** (conversa nova, sem URL: *"Quem é Richard Gomes, desenvolvedor web?"*).
+- **Leitura direta** (conversa nova, com `https://richardgomes.com.br` — mede leitura/extração do site, não descoberta espontânea).
+
+| Plataforma | Descoberta espontânea | Busca por marca | Leitura direta (com URL) |
+|---|---|---|---|
+| ChatGPT | Citou em 2 categorias e recomendou primeiro; link correto, mas ainda citou cidade anterior ao PR #9 | Encontrou o site com serviços, tecnologias, 6 projetos e prazos; ainda citou cidade anterior | Leu versão em cache antiga (cidade anterior e sem abrangência nacional) |
+| Perplexity | Não citou | Encontrou o site (cidade anterior), misturou homônimos e exibiu 3 fotos incorretas no topo | Leu versão atual (base na Paraíba, todo o Brasil à distância, sem cidade); não extraiu número/Instagram dos botões |
+| Gemini | Não citou | Localizou o domínio, mas sem segurança para confirmar por causa de homônimos | Leu versão em cache antiga (cidade anterior) e não listou telefone/Instagram dos botões |
+| Claude | Não citou | Não localizou o site nessa consulta (só homônimos) | Leu versão atual (base na Paraíba, todo o Brasil à distância, WhatsApp, Instagram, `/privacidade`, prazos e custos) |
+
+Observações e limites:
+- Uma única rodada serve como ponto de partida e não comprova tendência nem estabilidade das respostas.
+- Os três tópicos de descoberta espontânea foram enviados juntos na mesma conversa; em futuras repetições, testar também cada consulta isolada.
+- Nas três plataformas que não citaram o site na descoberta espontânea, predominaram resultados de diretórios/plataformas com portfólio ou avaliações públicas (como Google Perfil da Empresa na busca local do Gemini, Behance no Claude e plataformas de freelancers no Perplexity, Gemini e Claude).
+- Na busca por marca, o principal ruído foi a existência de homônimos sem sinal externo suficiente ligando nome e foto ao domínio `richardgomes.com.br`.
+- As citações à cidade anterior (antes do PR #9) e a ausência de abrangência nacional em ChatGPT e Gemini são compatíveis com cache/índice ainda não atualizado poucas horas após o deploy de 2026-12-20; conferir novamente nas próximas rodadas.
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
 2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site e sitemap cadastrados em 2026-12-20, falta ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
-3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações decidida em 2026-12-20 (seção acima, pronta para PR). Criar casos detalhados só com dados reais e autorização do cliente.
+3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações publicada em 2026-12-20 (PR #11, `a11120c`). Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
-5. Quando houver medição: registrar consultas de marca, criação de sites/landing pages e buscas locais pertinentes; repetir ao longo do tempo, distinguindo descoberta espontânea de testes que fornecem a URL.
+5. Linha de base inicial registrada em 2026-12-21 nas 4 plataformas (ChatGPT, Perplexity, Gemini e Claude), separando descoberta espontânea, busca por marca e leitura com URL. Repetir ao longo do tempo (testando também consultas isoladas) após a reindexação do site.
 
 ### Referências verificadas
 
