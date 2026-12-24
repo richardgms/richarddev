@@ -8,10 +8,10 @@ import { SectionEyebrow } from '@/components/ui/section-eyebrow';
 
 const projects = [
     {
-        title: 'Estiga Total',
-        desc: 'Landing Page de Alta Conversão para Academia. Foco em matrículas e planos.',
-        image: '/assets/images/Cards/estigacard.webp',
-        link: 'https://estigatotal.com.br/',
+        title: 'Soberano Burguer',
+        desc: 'Site de hamburgueria artesanal com página para cada unidade, animação ao rolar e acesso direto ao cardápio.',
+        image: '/assets/images/Cards/soberanocard.webp',
+        link: 'https://www.soberanoburguerpb.com.br/',
     },
     {
         title: 'NutriBox',
@@ -20,22 +20,40 @@ const projects = [
         link: 'https://nutriboxfit.com.br/',
     },
     {
+        title: 'VP Auto Center',
+        desc: 'Site de oficina mecânica com serviços, localização e pedido de orçamento direto pelo WhatsApp.',
+        image: '/assets/images/Cards/vpcard.webp',
+        link: 'https://vpautocenter.com.br/',
+    },
+    {
         title: 'Leilane Andreia',
         desc: 'Portfólio Institucional Clean/Chic. Foco em transmitir elegância e autoridade no nicho.',
         image: '/assets/images/Cards/leilanecard.webp',
         link: 'https://leilaneandreia.com.br/',
     },
     {
-        title: 'Josi Souza',
-        desc: 'Site profissional corporativo focado em presença digital e conversão imediata.',
-        image: '/assets/images/Cards/josicard.webp',
-        link: 'https://josisouza.netlify.app/',
+        title: 'Nelsinho Personal',
+        desc: 'Site de personal trainer com serviços, planos e contato direto pelo WhatsApp.',
+        image: '/assets/images/Cards/nelsinhocard.webp',
+        link: 'https://nelsinhopersonal.com.br/',
     },
     {
         title: 'Cícero Joias',
         desc: 'Catálogo digital de joias com design elegante e sofisticado p/ atração de clientes VIP.',
         image: '/assets/images/Cards/cicerocard.webp',
         link: 'https://cicerojoias.com/',
+    },
+    {
+        title: 'Edilene Barros',
+        desc: 'Site de estética avançada com apresentação da profissional, tratamentos e agendamento de avaliação.',
+        image: '/assets/images/Cards/edilenecard.webp',
+        link: 'https://edileneesteticista.com.br/',
+    },
+    {
+        title: 'Josi Souza',
+        desc: 'Site profissional corporativo focado em presença digital e conversão imediata.',
+        image: '/assets/images/Cards/josicard.webp',
+        link: 'https://josisouza.netlify.app/',
     },
     {
         title: 'Joanderson Bombeiro',
