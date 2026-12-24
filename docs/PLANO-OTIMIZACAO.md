@@ -252,6 +252,13 @@ Observações e limites:
 - Na busca por marca, o principal ruído foi a existência de homônimos sem sinal externo suficiente ligando nome e foto ao domínio `richardgomes.com.br`.
 - As citações à cidade anterior (antes do PR #9) e a ausência de abrangência nacional em ChatGPT e Gemini são compatíveis com cache/índice ainda não atualizado poucas horas após o deploy de 2026-12-20; conferir novamente nas próximas rodadas.
 
+### Portfólio com 9 projetos — 2026-12-24 (em andamento, não publicado)
+
+- Decisão do Richard: retirar a Estiga Total (domínio `estigatotal.com.br` vencido em 2026-11-25) e incluir Soberano Burguer, VP Auto Center, Edilene Barros e Nelsinho Personal; 9 cards, em 3 linhas de 3 no computador.
+- Branch `conteudo/portfolio-9-projetos`. Imagens refeitas com capturas dos sites na mesma moldura dos cards anteriores. Soberano usa a página `/santa-rita`, porque a entrada do site não mostra as imagens de fundo.
+- Build e lint do arquivo passaram. No servidor local (1440 px e 412 px): 9 cards com imagem carregada e links certos, sem estouro lateral e sem erro no console. Falta a aprovação visual do Richard.
+- Crédito "Desenvolvido por Richard Gomes" com link: já existe em Soberano e VP; preparado, sem publicar, nos rodapés de Edilene e Nelsinho (build passou nos dois).
+
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
