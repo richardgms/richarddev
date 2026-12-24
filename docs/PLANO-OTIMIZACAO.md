@@ -258,7 +258,7 @@ Observações e limites:
 - Branch `conteudo/portfolio-9-projetos`. Imagens refeitas com capturas dos sites na mesma moldura dos cards anteriores. Soberano usa a página `/santa-rita`, porque a entrada do site não mostra as imagens de fundo.
 - Build e lint do arquivo passaram. No servidor local (1440 px e 412 px): 9 cards com imagem carregada e links certos, sem estouro lateral e sem erro no console. Visual aprovado pelo Richard em 2026-12-24.
 - Publicado em 2026-12-24 pelo PR #13 (`97aa33b`) e conferido em `https://richardgomes.com.br` (1440 px e 360 px): 9 cards com imagem carregada, sem estouro lateral e sem erro no console; os 9 sites do portfólio, `/`, `/privacidade`, `/sitemap.xml` e `/robots.txt` com HTTP 200; URL inexistente com 404.
-- `public/assets/images/Cards/estigacard.webp` ficou sem uso no site; apagar só com ok do Richard.
+- `estigacard.webp` apagado em 2026-12-24, com ok do Richard; segue no histórico do Git (`97aa33b`), caso precise servir de moldura para novos cards.
 
 ### Crédito com link nos sites dos clientes — 2026-12-24
 
