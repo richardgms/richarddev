@@ -165,7 +165,7 @@ Evidências brutas temporárias: `%TEMP%/codex-richarddev-seo-20261114/baseline.
 
 PR #7 mesclado no `main` (`5bb4633`) com ok do Richard. Conferido em `https://richardgomes.com.br`: home, privacidade, sitemap, robots e imagem de compartilhamento com HTTP 200 e sem noindex; URL inexistente com 404; HTTP e www com 301; sitemap com as duas páginas; metadados próprios da privacidade. Cliques nos cinco itens do menu a partir da privacidade testados no site publicado com o Playwright CLI.
 
-Próximo passo: item 3 abaixo (conteúdo). Do item 2, falta ler os primeiros dados do Bing e conferir se o Google leu o sitemap novo.
+Próximo passo: ver "Próximos acompanhamentos" abaixo.
 
 ### Linha de base do Search Console — 2026-12-20
 
@@ -252,17 +252,35 @@ Observações e limites:
 - Na busca por marca, o principal ruído foi a existência de homônimos sem sinal externo suficiente ligando nome e foto ao domínio `richardgomes.com.br`.
 - As citações à cidade anterior (antes do PR #9) e a ausência de abrangência nacional em ChatGPT e Gemini são compatíveis com cache/índice ainda não atualizado poucas horas após o deploy de 2026-12-20; conferir novamente nas próximas rodadas.
 
-### Portfólio com 9 projetos — 2026-12-24 (em andamento, não publicado)
+### Portfólio com 9 projetos — 2026-12-24 (publicado)
 
 - Decisão do Richard: retirar a Estiga Total (domínio `estigatotal.com.br` vencido em 2026-11-25) e incluir Soberano Burguer, VP Auto Center, Edilene Barros e Nelsinho Personal; 9 cards, em 3 linhas de 3 no computador.
 - Branch `conteudo/portfolio-9-projetos`. Imagens refeitas com capturas dos sites na mesma moldura dos cards anteriores. Soberano usa a página `/santa-rita`, porque a entrada do site não mostra as imagens de fundo.
-- Build e lint do arquivo passaram. No servidor local (1440 px e 412 px): 9 cards com imagem carregada e links certos, sem estouro lateral e sem erro no console. Falta a aprovação visual do Richard.
-- Crédito "Desenvolvido por Richard Gomes" com link: já existe em Soberano e VP; preparado, sem publicar, nos rodapés de Edilene e Nelsinho (build passou nos dois).
+- Build e lint do arquivo passaram. No servidor local (1440 px e 412 px): 9 cards com imagem carregada e links certos, sem estouro lateral e sem erro no console. Visual aprovado pelo Richard em 2026-12-24.
+- Publicado em 2026-12-24 pelo PR #13 (`97aa33b`) e conferido em `https://richardgomes.com.br` (1440 px e 360 px): 9 cards com imagem carregada, sem estouro lateral e sem erro no console; os 9 sites do portfólio, `/`, `/privacidade`, `/sitemap.xml` e `/robots.txt` com HTTP 200; URL inexistente com 404.
+- `estigacard.webp` apagado em 2026-12-24, com ok do Richard; segue no histórico do Git (`97aa33b`), caso precise servir de moldura para novos cards.
+
+### Crédito com link nos sites dos clientes — 2026-12-24
+
+- No ar, com "Desenvolvido por Richard Gomes" apontando para `https://richardgomes.com.br`: Soberano Burguer, VP Auto Center, Leilane Andreia (`98f3bf0`), NutriBox (`82d8d83`), Nelsinho Personal (`4143ab0`) e Edilene Barros (`7825da5`).
+- Aprendizado: o botão flutuante do WhatsApp cobria o crédito no Nelsinho (computador) e na Edilene (celular de 360 px). Corrigido com espaço no rodapé e conferido de 320 a 1920 px. Em novos créditos, testar com a página rolada até o fim, inclusive em 360 px.
+- Pendentes: Cícero Joias (pronto no código, publicação bloqueada na hospedagem), Josi Souza e Joanderson Bombeiro (sem crédito).
+
+### Leituras dos painéis — 2026-12-23
+
+- **Google, sitemap:** lido em 2026-12-20, com 2 páginas.
+- **Google, indexação (dados de 2026-12-17):** 1 página indexada e 1 redirecionamento.
+- **Google, desempenho (2026-10-19 a 2026-12-22):** 3 cliques, 38 impressões, CTR 7,9%, posição média 4,4. Consulta "richard gomes": 0 cliques e 4 impressões.
+- **Google, IA generativa (Beta):** 7 impressões e 0 cliques.
+- **Google, links externos:** 1, vindo de `vpautocenter.com.br`.
+- **Bing, sitemap:** lido em 2026-12-22, com 2 páginas e 0 erros.
+- **Bing, desempenho até 2026-12-22:** 0 cliques, 0 impressões e 0 citações de IA. O Site Explorer mostra 1 URL indexada, 2 impressões e última visita em 2026-11-22.
+- Volume ainda baixo demais para concluir tendência. Os créditos novos entraram em 2026-12-24, depois destas leituras.
 
 ### Próximos acompanhamentos
 
 1. (Feito em 2026-12-20) Depois de publicar: verificar home, privacidade, sitemap, robots, redirecionamentos, 404, imagens e metadados; preservar noindex dos deploy previews.
-2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); falta conferir se ele leu o sitemap novo; no Bing, site e sitemap cadastrados em 2026-12-20, falta ler os primeiros dados; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
+2. Nos painéis: Google lido em 2026-12-20 (linha de base acima); Google e Bing relidos em 2026-12-23, ambos já com o sitemap de 2 páginas; na próxima leitura, comparar com esses números e ver se os créditos aparecem como links externos; medir contatos de WhatsApp e origem do tráfego sem presumir atribuição completa de IA.
 3. Conteúdo: área de atendimento resolvida em 2026-12-20 (PR #9, `8692504`); revisão das 4 alegações publicada em 2026-12-20 (PR #11, `a11120c`). Criar casos detalhados só com dados reais e autorização do cliente.
 4. Reavaliar D2 (animações/JS) com teste visual, incluindo navegação sem JS, antes de ampliar esta rodada. Não reescrever conteúdo só para modelos nem adicionar llms.txt sem consumidor ou experimento concreto.
 5. Linha de base inicial registrada em 2026-12-21 nas 4 plataformas (ChatGPT, Perplexity, Gemini e Claude), separando descoberta espontânea, busca por marca e leitura com URL. Repetir ao longo do tempo (testando também consultas isoladas) após a reindexação do site.
