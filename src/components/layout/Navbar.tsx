@@ -44,7 +44,7 @@ export function Navbar() {
                         <li key={link.href}>
                             <Link
                                 href={link.href}
-                                className="text-sm font-medium text-[#a3aed0] hover:text-white transition-colors"
+                                className="inline-block py-2 text-sm font-medium text-[#a3aed0] hover:text-white transition-colors"
                             >
                                 {link.label}
                             </Link>
@@ -78,23 +78,23 @@ export function Navbar() {
 
             {/* Mobile Menu Overlay */}
             <div
-                className={`md:hidden absolute top-full left-0 w-full bg-background-base border-b border-white/10 transition-all duration-300 overflow-hidden ${isMobileMenuOpen ? 'max-h-96 py-4 opacity-100' : 'max-h-0 py-0 opacity-0 pointer-events-none'
+                className={`md:hidden absolute top-full left-0 w-full bg-background-base border-b border-white/10 transition-all duration-300 overflow-hidden ${isMobileMenuOpen ? 'max-h-96 pt-1.5 pb-4 opacity-100' : 'max-h-0 py-0 opacity-0 pointer-events-none'
                     }`}
                 inert={!isMobileMenuOpen}
             >
-                <ul className="flex flex-col items-center gap-6">
+                <ul className="flex flex-col items-center gap-1">
                     {navLinks.map((link) => (
                         <li key={link.href}>
                             <Link
                                 href={link.href}
-                                className="text-base font-medium text-[#a3aed0] hover:text-white transition-colors"
+                                className="block px-6 py-2.5 text-base font-medium text-[#a3aed0] hover:text-white transition-colors"
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 {link.label}
                             </Link>
                         </li>
                     ))}
-                    <li>
+                    <li className="mt-2.5">
                         <Link
                             href="/#contato"
                             className="group inline-flex items-center gap-2 rounded-full bg-brand px-8 py-3 text-sm font-semibold text-white shadow-[0_4px_20px_rgba(0,91,235,0.5)] transition-all duration-300 hover:bg-brand-light"

@@ -17,7 +17,7 @@ export function HeroSection() {
                     <div className="flex flex-col gap-7 lg:gap-8 motion-safe:animate-[riseIn_0.8s_ease-out]">
                         {/* Issue / eyebrow */}
                         <div className="flex items-center gap-3.5 font-mono text-[11px] uppercase tracking-[0.2em] text-text-muted">
-                            <span className="text-brand-light font-semibold">FULLSTACK & IA</span>
+                            <span className="text-brand-text font-semibold">FULLSTACK & IA</span>
                             <span className="w-[60px] h-px bg-brand" />
                             <span>Landing Pages de Alta Conversão</span>
                         </div>
@@ -55,7 +55,7 @@ export function HeroSection() {
                             </Button>
                             <a
                                 href="#portfolio"
-                                className="group inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
+                                className="group -my-3.5 inline-flex items-center gap-1.5 py-3.5 font-mono text-xs uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
                             >
                                 <span>Ver projetos</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">

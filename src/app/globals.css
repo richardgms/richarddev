@@ -6,6 +6,8 @@
   /* Deep Blue */
   --color-brand-hover: #004bbb;
   --color-brand-light: #3380f2;
+  /* Azul para texto pequeno em fundo escuro: contraste mínimo de 4,5:1 */
+  --color-brand-text: #4a8ff5;
   --color-background-base: #0A1428;
   /* Dark Navy Base */
   --color-background-deep: #060d1e;

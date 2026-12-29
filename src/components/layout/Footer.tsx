@@ -26,10 +26,10 @@ export function Footer() {
                         </p>
                     </div>
 
-                    <nav className="flex items-center gap-6" aria-label="Navegação do Rodapé">
-                        <Link href="/#home" className="text-sm text-[#a3aed0] hover:text-white transition-colors">Início</Link>
-                        <Link href="/#servicos" className="text-sm text-[#a3aed0] hover:text-white transition-colors">Serviços</Link>
-                        <Link href="/#portfolio" className="text-sm text-[#a3aed0] hover:text-white transition-colors">Portfólio</Link>
+                    <nav className="-my-3 flex items-center gap-2" aria-label="Navegação do Rodapé">
+                        <Link href="/#home" className="inline-block px-2 py-3 text-sm text-[#a3aed0] hover:text-white transition-colors">Início</Link>
+                        <Link href="/#servicos" className="inline-block px-2 py-3 text-sm text-[#a3aed0] hover:text-white transition-colors">Serviços</Link>
+                        <Link href="/#portfolio" className="inline-block px-2 py-3 text-sm text-[#a3aed0] hover:text-white transition-colors">Portfólio</Link>
                     </nav>
 
                     <div className="flex items-center gap-4">
@@ -37,7 +37,7 @@ export function Footer() {
                             href="https://instagram.com/richard.sites"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#a3aed0] hover:text-brand transition-colors flex items-center justify-center"
+                            className="-m-3 flex h-11 w-11 items-center justify-center text-[#a3aed0] hover:text-brand transition-colors"
                             aria-label="Acessar Instagram (abre em nova aba)"
                         >
                             <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

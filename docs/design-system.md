@@ -119,3 +119,8 @@ Definidos em `globals.css` dentro de `.spotlight-card`:
   </CardFooter>
 </SpotlightCard>
 ```
+
+## Toque e leitura (29/12/2026)
+
+- Link solto (menu, rodapé, ícone, "Ver projetos") tem área de toque de 44 px de altura no celular. Usar `padding` para crescer a área e margem negativa para não mudar o visual.
+- Texto pequeno em azul sobre fundo escuro usa `text-brand-text` (`--color-brand-text`, contraste de 4,7 ou mais nos pontos medidos). `brand-light` ficou abaixo de 4,5 no rótulo do topo (3,97) e em "Visitar site" (4,44).
