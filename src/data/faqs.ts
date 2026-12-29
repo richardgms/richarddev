@@ -7,7 +7,7 @@ export const faqs = [
   },
   {
     question: 'Quanto tempo demora para ficar pronto?',
-    answer: 'Enquanto o mercado tradicional leva de 20 a 30 dias, minha <strong>Metodologia Ágil</strong> permite entregar Landing Pages em <strong>3 a 5 dias úteis</strong> e Sites Institucionais em até <strong>10 dias</strong>, sem perder a qualidade visual e de código.'
+    answer: 'Enquanto o mercado tradicional leva de 20 a 30 dias, minha <strong>Metodologia Ágil</strong> permite entregar a página única em <strong>3 a 5 dias úteis</strong> e Sites Institucionais em até <strong>10 dias</strong>, sem perder a qualidade visual e de código.'
   },
   {
     question: 'Eu preciso pagar mensalidade?',

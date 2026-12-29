@@ -19,7 +19,7 @@ export function HeroSection() {
                         <div className="flex items-center gap-3.5 font-mono text-[11px] uppercase tracking-[0.2em] text-text-muted">
                             <span className="text-brand-text font-semibold">FULLSTACK & IA</span>
                             <span className="w-[60px] h-px bg-brand" />
-                            <span>Landing Pages de Alta Conversão</span>
+                            <span>Sites de página única</span>
                         </div>
 
                         {/* Headline */}
@@ -36,7 +36,7 @@ export function HeroSection() {
 
                         {/* Deck */}
                         <p className="font-secondary italic font-light text-base md:text-lg leading-[1.55] text-text-secondary max-w-[460px] m-0">
-                            Desenvolvo <span className="font-medium text-white">landing pages sofisticadas</span>, <span className="font-medium text-white">sites institucionais de alto padrão</span> e <span className="font-medium text-white">automações integradas</span>. Posicione sua marca com autoridade e receba <span className="font-medium text-white">contatos qualificados</span> direto no seu <span className="font-medium text-white">WhatsApp</span>.
+                            Desenvolvo <span className="font-medium text-white">sites de página única</span>, <span className="font-medium text-white">sites institucionais de alto padrão</span> e <span className="font-medium text-white">automações integradas</span>. Posicione sua marca com autoridade e receba <span className="font-medium text-white">contatos qualificados</span> direto no seu <span className="font-medium text-white">WhatsApp</span>.
                         </p>
 
                         {/* CTAs */}
