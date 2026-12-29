@@ -54,7 +54,7 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
+                        <p className="text-lg font-bold text-white">Sob orçamento</p>
                         <div className="w-full h-px bg-white/5 my-1"></div>
                         <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
                             {['Multi-páginas', 'SEO Otimizado', 'Painel Admin (Opcional)'].map((item, i) => (
@@ -107,7 +107,7 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <div className="px-6 flex flex-col gap-1 w-full">
+                        <div className="flex flex-col gap-1 w-full">
                             <p className="text-2xl font-bold text-white">A partir de R$&nbsp;800</p>
                             <p className="text-sm text-[#a3aed0]">Pagamento único: metade para começar, metade na entrega</p>
                         </div>
@@ -160,7 +160,7 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
+                        <p className="text-lg font-bold text-white">Sob orçamento</p>
                         <div className="w-full h-px bg-white/5 my-1"></div>
                         <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
                             {['Alta Taxa de Conversão', 'Copywriting Visual', 'Integração com Checkouts'].map((item, i) => (
