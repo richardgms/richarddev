@@ -54,6 +54,7 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
+                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
                         <div className="w-full h-px bg-white/5 my-1"></div>
                         <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
                             {['Multi-páginas', 'SEO Otimizado', 'Painel Admin (Opcional)'].map((item, i) => (
@@ -98,17 +99,21 @@ export function ServicesSection() {
                         </div>
                         <div className="flex flex-col gap-1 md:gap-1.5 w-full">
                             <CardHeader className="p-0 gap-0">
-                                <CardTitle className="!text-2xl">Landing Pages de Alta Conversão</CardTitle>
+                                <CardTitle className="!text-2xl">Página única</CardTitle>
                             </CardHeader>
                             <CardContent className="p-0">
                                 <CardDescription className="text-[#a3aed0]">
-                                    Páginas únicas focadas visual e estrategicamente para transformar visitantes em <span className="font-medium text-white">leads no WhatsApp</span> e clientes reais.
+                                    Seu negócio explicado em uma só página, com um botão para o cliente chamar você no WhatsApp.
                                 </CardDescription>
                             </CardContent>
                         </div>
+                        <div className="px-6 flex flex-col gap-1 w-full">
+                            <p className="text-2xl font-bold text-white">A partir de R$&nbsp;800</p>
+                            <p className="text-sm text-[#a3aed0]">Pagamento único: metade para começar, metade na entrega</p>
+                        </div>
                         <div className="w-full h-px bg-white/5 my-1"></div>
                         <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
-                            {['Design Persuasivo', 'Carregamento Ultra-rápido', 'Integração com WhatsApp'].map((item, i) => (
+                            {['Textos escritos com as informações que você me passar', 'Botão do WhatsApp e versão para celular', 'Publicação e 2 rodadas de ajustes'].map((item, i) => (
                                 <li key={i} className="flex items-center gap-3 text-sm text-[#e2e8f0]">
                                     <span className="text-brand flex-shrink-0">
                                         <svg width="1.2em" height="1.2em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
@@ -121,7 +126,7 @@ export function ServicesSection() {
                         </ul>
                         <CardFooter className="p-0 w-full flex justify-center mt-2">
                             <Button href="#contato" variant="default" className="group w-full justify-center text-white hover:text-white px-6 py-2.5 h-auto text-sm transition-all duration-300">
-                                <span>Quero uma Landing Page</span>
+                                <span>Quero uma página única</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 ml-1.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M21.0791 12.519C21.0744 12.7044 21.0013 12.8884 20.8599 13.0299L14.8639 19.0301C14.5711 19.3231 14.0962 19.3233 13.8032 19.0305C13.5103 18.7377 13.5101 18.2629 13.8029 17.9699L18.5233 13.2461L4.32813 13.2461C3.91391 13.2461 3.57813 12.9103 3.57812 12.4961C3.57812 12.0819 3.91391 11.7461 4.32812 11.7461L18.5158 11.7461L13.8029 7.03016C13.5101 6.73718 13.5102 6.2623 13.8032 5.9695C14.0962 5.6767 14.5711 5.67685 14.8639 5.96984L20.813 11.9228C20.976 12.0603 21.0795 12.2661 21.0795 12.4961C21.0795 12.5038 21.0794 12.5114 21.0791 12.519Z" fill="currentColor" />
                                 </svg>
@@ -155,6 +160,7 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
+                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
                         <div className="w-full h-px bg-white/5 my-1"></div>
                         <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
                             {['Alta Taxa de Conversão', 'Copywriting Visual', 'Integração com Checkouts'].map((item, i) => (
