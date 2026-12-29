@@ -57,7 +57,7 @@ const projects = [
     },
     {
         title: 'Joanderson Bombeiro',
-        desc: 'Landing page ágil e objetiva focada em serviços de emergência e laudos técnicos.',
+        desc: 'Página única ágil e objetiva focada em serviços de emergência e laudos técnicos.',
         image: '/assets/images/Cards/joandersoncard.webp',
         link: 'https://joandersonbc.netlify.app/',
     },
