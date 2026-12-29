@@ -17,7 +17,7 @@ export function HeroSection() {
                     <div className="flex flex-col gap-7 lg:gap-8 motion-safe:animate-[riseIn_0.8s_ease-out]">
                         {/* Issue / eyebrow */}
                         <div className="flex items-center gap-3.5 font-mono text-[11px] uppercase tracking-[0.2em] text-text-muted">
-                            <span className="text-brand-light font-semibold">FULLSTACK & IA</span>
+                            <span className="text-brand-text font-semibold">FULLSTACK & IA</span>
                             <span className="w-[60px] h-px bg-brand" />
                             <span>Landing Pages de Alta Conversão</span>
                         </div>
