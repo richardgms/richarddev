@@ -55,7 +55,7 @@ export function HeroSection() {
                             </Button>
                             <a
                                 href="#portfolio"
-                                className="group inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
+                                className="group -my-3.5 inline-flex items-center gap-1.5 py-3.5 font-mono text-xs uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
                             >
                                 <span>Ver projetos</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
