@@ -8,11 +8,11 @@ export function CTASection() {
     const { ref, isIntersecting } = useIntersectionObserver({ threshold: 0.2 });
 
     return (
-        <section id="contato" className="py-20 md:py-32 bg-background-base relative overflow-hidden flex items-center justify-center min-h-[60vh]">
+        <section id="contato" className="py-16 md:py-24 bg-background-base relative overflow-hidden flex items-center justify-center min-h-[60vh]">
             {/* Background Decorative Lighting */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] md:w-[60vw] md:h-[60vw] bg-brand/5 blur-[120px] rounded-full pointer-events-none -z-10"></div>
 
-            <div className="layout-container relative z-10 w-full">
+            <div className="layout-container relative z-10">
                 <SpotlightCard
                     ref={ref}
                     className={`relative overflow-visible rounded-3xl p-0 text-left max-w-5xl mx-auto bg-surface/60 backdrop-blur-md shadow-2xl transition-all duration-1000 ease-out border border-white/5 ${isIntersecting ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
@@ -25,7 +25,7 @@ export function CTASection() {
 
                     <div className="grid grid-cols-1 lg:grid-cols-12 w-full overflow-hidden rounded-3xl items-stretch">
                         {/* Left Side: Copy */}
-                        <div className="lg:col-span-7 p-6 md:p-10 lg:p-14 flex flex-col justify-center items-start text-left">
+                        <div className="lg:col-span-7 p-6 md:p-8 lg:p-12 flex flex-col justify-center items-start text-left">
                             <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white font-display tracking-tight leading-tight mb-4">
                                 Pronto para elevar o nível do seu negócio?
                             </h2>
@@ -60,7 +60,7 @@ export function CTASection() {
                         </div>
 
                         {/* Right Side: Code Window */}
-                        <div className="lg:col-span-5 p-6 md:p-10 lg:p-14 bg-background-deep/60 border-t lg:border-t-0 lg:border-l border-white/5 flex flex-col justify-center items-stretch h-full">
+                        <div className="lg:col-span-5 p-6 md:p-8 lg:p-12 bg-background-deep/60 border-t lg:border-t-0 lg:border-l border-white/5 flex flex-col justify-center items-stretch h-full">
                             <div className="w-full bg-[#060d1e]/80 border border-white/5 rounded-2xl font-mono text-xs md:text-sm text-[#a3aed0] relative overflow-hidden backdrop-blur-sm shadow-xl">
                                 {/* Terminal Header */}
                                 <div className="flex items-center gap-2 px-4 py-3 bg-surface border-b border-white/5">

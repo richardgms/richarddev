@@ -9,15 +9,15 @@ export function ProblemSolutionSection() {
     const { ref: cardsRef, isIntersecting: areCardsVisible } = useIntersectionObserver({ threshold: 0.1 });
 
     return (
-        <section className="py-24 bg-background-deep relative overflow-hidden text-center z-10 border-t border-white/5">
+        <section className="py-16 md:py-24 bg-background-deep relative overflow-hidden text-center z-10 border-t border-white/5">
             <div className="layout-container">
                 <div
                     ref={headerRef}
-                    className={`max-w-3xl mx-auto mb-16 transition-all duration-700 ease-out flex flex-col items-center ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+                    className={`max-w-3xl mx-auto mb-10 md:mb-16 transition-all duration-700 ease-out flex flex-col items-center ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                         }`}
                 >
                     <SectionEyebrow number="01" className="mb-5">O Problema</SectionEyebrow>
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 font-display tracking-tight leading-tight text-balance">
+                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 font-display tracking-tight leading-tight text-balance">
                         Por que você está <span className="text-gradient">perdendo dinheiro</span>?
                     </h2>
                     <p className="text-[#a3aed0] text-lg lg:text-xl max-w-2xl text-balance">
@@ -27,11 +27,11 @@ export function ProblemSolutionSection() {
 
                 <div
                     ref={cardsRef}
-                    className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left"
+                    className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 text-left"
                 >
                     {/* Card 1 */}
                     <SpotlightCard
-                        className={`p-8 md:p-10 flex flex-col gap-5 transition-all duration-700 delay-100 ease-out ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`p-6 md:p-8 flex flex-col gap-5 transition-all duration-700 delay-100 ease-out ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         <div className="w-14 h-14 rounded-2xl bg-brand/10 text-brand flex items-center justify-center text-[2.5rem]">
@@ -48,7 +48,7 @@ export function ProblemSolutionSection() {
 
                     {/* Card 2 */}
                     <SpotlightCard
-                        className={`p-8 md:p-10 flex flex-col gap-5 transition-all duration-700 delay-200 ease-out relative overflow-hidden ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`p-6 md:p-8 flex flex-col gap-5 transition-all duration-700 delay-200 ease-out relative overflow-hidden ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         <div className="absolute top-0 right-0 w-32 h-32 bg-brand/5 blur-3xl -z-10 rounded-full pointer-events-none"></div>
@@ -66,7 +66,7 @@ export function ProblemSolutionSection() {
 
                     {/* Card 3 */}
                     <SpotlightCard
-                        className={`p-8 md:p-10 flex flex-col gap-5 transition-all duration-700 delay-300 ease-out ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`p-6 md:p-8 flex flex-col gap-5 transition-all duration-700 delay-300 ease-out ${areCardsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         <div className="w-14 h-14 rounded-2xl bg-brand/10 text-brand flex items-center justify-center text-[2.5rem]">

@@ -10,11 +10,11 @@ export function ServicesSection() {
     const { ref, isIntersecting } = useIntersectionObserver({ threshold: 0.1 });
 
     return (
-        <section id="servicos" className="scroll-mt-8 md:scroll-mt-0 py-12 md:py-24 bg-background-base relative z-10">
+        <section id="servicos" className="scroll-mt-8 md:scroll-mt-0 py-16 md:py-24 bg-background-base relative z-10">
             <div className="layout-container">
                 {/* Section Header */}
                 <div
-                    className={`text-center mb-8 md:mb-16 transition-all duration-700 ease-out ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+                    className={`text-center mb-10 md:mb-16 transition-all duration-700 ease-out ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                         }`}
                 >
                     <SectionEyebrow number="02" className="mb-5">O Que Eu Faço</SectionEyebrow>
@@ -26,11 +26,11 @@ export function ServicesSection() {
                 {/* Services Grid */}
                 <div
                     ref={ref}
-                    className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-center"
+                    className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 items-center"
                 >
                     {/* Card 1 */}
                     <SpotlightCard
-                        className={`p-4 md:p-8 flex flex-col items-start gap-2 md:gap-4 text-white shadow-xl transition-all duration-700 delay-100 ease-out h-full ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`p-6 md:p-8 flex flex-col items-start gap-4 md:gap-5 text-white shadow-xl transition-all duration-700 delay-100 ease-out h-full ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         {/* Background Decorative Icon */}
@@ -54,9 +54,9 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
-                        <div className="w-full h-px bg-white/5 my-1"></div>
-                        <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
+                        <p className="text-lg font-bold text-white">Sob orçamento</p>
+                        <div className="w-full h-px bg-white/5"></div>
+                        <ul className="flex flex-col gap-2.5 w-full flex-1">
                             {['Multi-páginas', 'SEO Otimizado', 'Painel Admin (Opcional)'].map((item, i) => (
                                 <li key={i} className="flex items-center gap-3 text-sm text-[#e2e8f0]">
                                     <span className="text-brand flex-shrink-0">
@@ -68,7 +68,7 @@ export function ServicesSection() {
                                 </li>
                             ))}
                         </ul>
-                        <CardFooter className="p-0 w-full flex justify-center mt-2">
+                        <CardFooter className="p-0 w-full flex justify-center">
                             <Button href="#contato" variant="outline" className="group w-full justify-center border-brand/35 text-brand-light hover:text-white hover:border-brand/60 px-6 py-2.5 h-auto text-sm transition-all duration-300">
                                 <span>Quero um Site</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 ml-1.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +80,7 @@ export function ServicesSection() {
 
                     {/* Card 2 - Featured */}
                     <SpotlightCard
-                        className={`relative overflow-visible p-4 md:p-8 flex flex-col items-start gap-2 md:gap-4 text-white transition-all duration-700 delay-200 ease-out border border-brand/30 bg-surface shadow-[0_10px_40px_rgba(0,91,235,0.25)] lg:-translate-y-4 lg:hover:-translate-y-6 ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`relative overflow-visible p-6 md:p-8 flex flex-col items-start gap-4 md:gap-5 text-white transition-all duration-700 delay-200 ease-out border border-brand/30 bg-surface shadow-[0_10px_40px_rgba(0,91,235,0.25)] lg:-translate-y-4 lg:hover:-translate-y-6 ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         {/* Background Decorative Icon */}
@@ -107,12 +107,12 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <div className="px-6 flex flex-col gap-1 w-full">
+                        <div className="flex flex-col gap-1 w-full">
                             <p className="text-2xl font-bold text-white">A partir de R$&nbsp;800</p>
                             <p className="text-sm text-[#a3aed0]">Pagamento único: metade para começar, metade na entrega</p>
                         </div>
-                        <div className="w-full h-px bg-white/5 my-1"></div>
-                        <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
+                        <div className="w-full h-px bg-white/5"></div>
+                        <ul className="flex flex-col gap-2.5 w-full flex-1">
                             {['Textos escritos com as informações que você me passar', 'Botão do WhatsApp e versão para celular', 'Publicação e 2 rodadas de ajustes'].map((item, i) => (
                                 <li key={i} className="flex items-center gap-3 text-sm text-[#e2e8f0]">
                                     <span className="text-brand flex-shrink-0">
@@ -124,7 +124,7 @@ export function ServicesSection() {
                                 </li>
                             ))}
                         </ul>
-                        <CardFooter className="p-0 w-full flex justify-center mt-2">
+                        <CardFooter className="p-0 w-full flex justify-center">
                             <Button href="#contato" variant="default" className="group w-full justify-center text-white hover:text-white px-6 py-2.5 h-auto text-sm transition-all duration-300">
                                 <span>Quero uma página única</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 ml-1.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -136,7 +136,7 @@ export function ServicesSection() {
 
                     {/* Card 3 */}
                     <SpotlightCard
-                        className={`p-4 md:p-8 flex flex-col items-start gap-2 md:gap-4 text-white shadow-xl transition-all duration-700 delay-300 ease-out h-full ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+                        className={`p-6 md:p-8 flex flex-col items-start gap-4 md:gap-5 text-white shadow-xl transition-all duration-700 delay-300 ease-out h-full ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
                             }`}
                     >
                         {/* Background Decorative Icon */}
@@ -160,9 +160,9 @@ export function ServicesSection() {
                                 </CardDescription>
                             </CardContent>
                         </div>
-                        <p className="px-6 text-lg font-bold text-white">Sob orçamento</p>
-                        <div className="w-full h-px bg-white/5 my-1"></div>
-                        <ul className="flex flex-col gap-1.5 md:gap-2.5 w-full flex-1">
+                        <p className="text-lg font-bold text-white">Sob orçamento</p>
+                        <div className="w-full h-px bg-white/5"></div>
+                        <ul className="flex flex-col gap-2.5 w-full flex-1">
                             {['Alta Taxa de Conversão', 'Copywriting Visual', 'Integração com Checkouts'].map((item, i) => (
                                 <li key={i} className="flex items-center gap-3 text-sm text-[#e2e8f0]">
                                     <span className="text-brand flex-shrink-0">
@@ -174,7 +174,7 @@ export function ServicesSection() {
                                 </li>
                             ))}
                         </ul>
-                        <CardFooter className="p-0 w-full flex justify-center mt-2">
+                        <CardFooter className="p-0 w-full flex justify-center">
                             <Button href="#contato" variant="outline" className="group w-full justify-center border-brand/35 text-brand-light hover:text-white hover:border-brand/60 px-6 py-2.5 h-auto text-sm transition-all duration-300">
                                 <span>Vender Infoproduto</span>
                                 <svg className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 ml-1.5" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">

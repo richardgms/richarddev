@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
 export default function PrivacidadePage() {
   return (
-    <section className="max-w-3xl mx-auto px-4 pt-32 pb-20 text-[#a3aed0] space-y-6 leading-relaxed">
+    <section className="layout-container max-w-3xl pt-28 pb-16 md:pt-32 md:pb-24 text-[#a3aed0] space-y-6 leading-relaxed">
       <h1 className="font-display text-3xl md:text-4xl font-bold text-white">Política de Privacidade</h1>
       <p>
         Este site usa o <strong className="text-white">Google Analytics</strong> para entender, de forma
