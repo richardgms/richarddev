@@ -124,3 +124,15 @@ Definidos em `globals.css` dentro de `.spotlight-card`:
 
 - Link solto (menu, rodapé, ícone, "Ver projetos") tem área de toque de 44 px de altura no celular. Usar `padding` para crescer a área e margem negativa para não mudar o visual.
 - Texto pequeno em azul sobre fundo escuro usa `text-brand-text` (`--color-brand-text`, contraste de 4,7 ou mais nos pontos medidos). `brand-light` ficou abaixo de 4,5 no rótulo do topo (3,97) e em "Visitar site" (4,44).
+
+---
+
+## Regra única de espaçamento e largura máxima (30/12/2026 — Opção 1 aprovada)
+
+- **Largura máxima:** `.layout-container` (`w-[90%] max-w-[1200px] mx-auto`) nas seções gerais e `layout-container max-w-3xl` (`768 px`) em textos corridos (`/privacidade` e `#faq`). Não combinar `w-full` com `.layout-container` (anula o `w-[90%]` e zera a margem lateral).
+- **Respiro das seções:** `py-16` (`64 px`) no celular e `md:py-24` (`96 px`) no computador (Problema, Serviços, Método, Portfólio, Dúvidas e Contato). Rodapé com `py-16` (`64 px`) e divisória simétrica (`32 px` acima e `32 px` abaixo).
+- **Selo → título → texto:** sempre `20 px` (`mb-5` / `gap-5`), inclusive em Método.
+- **Cabeçalho → conteúdo (grade/lista):** `40 px` (`mb-10` / `gap-10`) no celular e `64 px` (`md:mb-16` / `lg:gap-16`) no computador.
+- **Cartões (grade e padding interno):** `24 px` (`gap-6` / `p-6`) no celular e `32 px` (`md:gap-8` / `md:p-8`) no computador. Em `ServicesSection`, ritmo interno de `16 px` no celular e `20 px` no computador (`gap-4 md:gap-5`), com divisória simétrica.
+- **Capa (`#home`) no celular e telas médias:** alinhada à esquerda abaixo de `640 px` (botão travado na largura do texto a partir de `480 px` para não esticar), centralizada em `640–1023 px` e duas colunas intactas em `1024 px+`.
+

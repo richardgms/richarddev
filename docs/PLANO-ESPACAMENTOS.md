@@ -1,6 +1,6 @@
 # Plano de espaçamentos e responsividade
 
-Resumo: revisão completa dos espaços do site, pedida pelo Richard em 29/12/2026. Ele quer distâncias iguais entre elementos da mesma seção, margens coerentes e o site organizado em qualquer tela. Só fica diferente o que tiver motivo de design, explicado. Estado: diagnóstico inicial feito pelo código; medição e correções ainda não começaram.
+Resumo: revisão completa dos espaços do site, pedida pelo Richard em 29/12/2026. Ele quer distâncias iguais entre elementos da mesma seção, margens coerentes e o site organizado em qualquer tela. Só fica diferente o que tiver motivo de design, explicado. Estado: **Etapas 1 a 4 concluídas localmente em 30/12/2026** (aguardando ok para publicar/enviar ao GitHub).
 
 Branch: `fix/espacamentos` · Pasta: `Workspace/richarddev-preco` (cópia separada) · Nada publicado.
 
@@ -76,25 +76,28 @@ Medição real no navegador em 390 px (cartão com `p-4` = 16 px) e 1366 px (car
 - `next dev` acrescenta um bloco ao `AGENTS.md`; não misturar isso com os commits de espaçamento.
 - Não precisa de biblioteca, repositório nem skill de fora.
 
+## Medições finais após aplicar a Opção 1 (30/12/2026, Playwright CLI local, rastreio bloqueado)
+
+Testado em `http://localhost:3005` (`/` e `/privacidade`) em **320, 390, 600, 768, 1024, 1366 e 1920 px**, com `googletagmanager`, `google-analytics`, `cloudflareinsights` e `gtag/js` bloqueados.
+
+| Seção | 320 px | 390 px | 600 px | 768 px | 1024 px | 1366 px | 1920 px |
+|---|---|---|---|---|---|---|---|
+| **Capa (`#home`)** `pt/pb` · margem X · largura | 85/20 · 16 · 288 | 85/20 · 20 · 351 | 85/20 · 30 · 540 | 85/20 · 38 · 691 | 96/64 · 51 · 922 | 96/64 · 83 · 1200 | 96/64 · 360 · 1200 |
+| **Problema** `pt/pb` · margem X · selo→h2→p · `gap` | 64/64 · 16 · 20/20 · 24 | 64/64 · 20 · 20/20 · 24 | 64/64 · 30 · 20/20 · 24 | 96/96 · 38 · 20/20 · 32 | 96/96 · 51 · 20/20 · 32 | 96/96 · 83 · 20/20 · 32 | 96/96 · 360 · 20/20 · 32 |
+| **Serviços** `pt/pb` · margem X · selo→h2 · `gap` | 64/64 · 16 · 20 · 24 | 64/64 · 20 · 20 · 24 | 64/64 · 30 · 20 · 24 | 96/96 · 38 · 20 · 32 | 96/96 · 51 · 20 · 32 | 96/96 · 83 · 20 · 32 | 96/96 · 360 · 20 · 32 |
+| **Método** `pt/pb` · margem X · selo→h2→p · `gap` | 64/64 · 16 · 20/20 · 40 | 64/64 · 20 · 20/20 · 40 | 64/64 · 30 · 20/20 · 40 | 96/96 · 38 · 20/20 · 40 | 96/96 · 51 · 20/20 · 64 | 96/96 · 83 · 20/20 · 64 | 96/96 · 360 · 20/20 · 64 |
+| **Portfólio** `pt/pb` · margem X · selo→h2→p · `gap` · cartão | 64/64 · 16 · 20/20 · 24 · p24 | 64/64 · 20 · 20/20 · 24 · p24 | 64/64 · 30 · 20/20 · 24 · p24 | 96/96 · 38 · 20/20 · 32 · p32 | 96/96 · 51 · 20/20 · 32 · p32 | 96/96 · 83 · 20/20 · 32 · p32 | 96/96 · 360 · 20/20 · 32 · p32 |
+| **Dúvidas (`#faq`)** `pt/pb` · margem X · largura · selo→h2 | 64/64 · 16 · 288 · 20 | 64/64 · 20 · 351 · 20 | 64/64 · 30 · 540 · 20 | 96/96 · 38 · 691 · 20 | 96/96 · 128 · 768 · 20 | 96/96 · 299 · 768 · 20 | 96/96 · 576 · 768 · 20 |
+| **Contato (`#contato`)** `pt/pb` · margem X · cartão | 64/64 · **16** · p24 | 64/64 · **20** · p24 | 64/64 · **30** · p24 | 96/96 · **38** · p32 | 96/96 · **51** · p48 | 96/96 · **83** · p48 | 96/96 · **360** · p48 |
+| **Rodapé (`footer`)** `pt/pb` · margem X · divisória (antes/depois) | 64/64 · 16 · 32/32 | 64/64 · 20 · 32/32 | 64/64 · 30 · 32/32 | 64/64 · 38 · 32/32 | 64/64 · 51 · 32/32 | 64/64 · 83 · 32/32 | 64/64 · 360 · 32/32 |
+| **Privacidade (`/privacidade`)** `pt/pb` · margem X · largura | 112/64 · **16** · 288 | 112/64 · **20** · 351 | 112/64 · **30** · 540 | 128/96 · **38** · 691 | 128/96 · **128** · 768 | 128/96 · **299** · 768 | 128/96 · **576** · 768 |
+
+- **Sobra lateral (`overflowX`):** `0 px` em todas as 7 larguras (início e `/privacidade`).
+- **Capa no celular/telas médias (alinhamento aprovado em 30/12/2026):** esquerda em `< 640 px` (botão travado em `229 px` a partir de `480 px` para não esticar em celulares largos); centralizado em `640–1023 px`; computador (`1024 px+`) intacto.
+- **Contraste medido (390 px):** texto secundário sobre fundo base `8,33:1` e sobre cartão `7,67:1`; `brand-text` sobre base `5,72:1`; texto suave no rodapé `5,51:1` (todos `>= 4,5:1`).
+- **Pendências pequenas encontradas na medição de toque (390 px, fora do escopo desta etapa):** botão `Abrir menu` (`32 × 32 px`), logo `Richard Gomes.` (`36 px` no topo / `30 px` no rodapé) e link inline `Privacidade` no rodapé (`15 px`).
+
 ## Em aberto (próxima etapa)
 
-- **Regra única de espaçamento para o restante do site — APROVADA Opção 1 (Equilibrada) em 30/12/2026:**
-  - Respiro das seções: `64 px` (`py-16`) no celular e `96 px` (`md:py-24`) no computador (incluindo Contato, igualando às demais).
-  - Selo → título: sempre `20 px` (`mb-5` / `gap-5`, inclusive em Método).
-  - Título → conteúdo: `40 px` (`mb-10`) no celular e `64 px` (`md:mb-16`) no computador.
-  - Cartões: `24 px` (`gap-6` / `p-6`) no celular e `32 px` (`md:gap-8` / `md:p-8`) no computador (tirando o aperto interno de Serviços no celular).
-  - Margens laterais e largura máxima: corrigir Contato (`w-full` anulando `.layout-container`) e Privacidade (`layout-container max-w-3xl` sem `px-4` extra), garantindo `1200 px` geral e `768 px` em textos corridos em todas as seções.
-  - Regra geral do Richard gravada no SB (`estilo/Simetria de espaçamento e largura máxima em sites.md`): simetria antes e depois de cada bloco/divisória, área de toque de 44 px sem buraco visual, largura máxima obrigatória e título com destaque real.
-- **Capa (`HeroSection`) no celular e telas médias — aplicada e validada (29/12/2026; ajuste fino pendente no breakpoint):**
-  - Direção aprovada pelo Richard: abre direto em `Sites que convertem.` (sem rótulo técnico nem linha repetitiva em itálico), texto curto focado em páginas únicas, institucionais e WhatsApp, botão `Solicitar orçamento` + `Ver projetos`, linha divisória e faixa aberta com foto redonda, `+30 projetos entregues` e `Atendo todo o Brasil, à distância` (sem repetir o nome já presente no menu).
-  - Alinhamento híbrido (Opção 1): esquerda `< 480 px`, centralizado `480–1023 px`, computador (`1024 px+`) 100% intacto.
-  - **Pendência levantada pelo Richard (30/12/2026):** *"no mobile, não parece estar alinhado à esquerda"*. Causa provável: o corte em `480 px` (`min-[480px]:items-center`) centraliza cedo demais em celulares largos/dobráveis ou telas com largura CSS entre ~480 e 639 px. Conferir no próximo chat qual largura o aparelho dele reporta e subir o corte de centralização (ex.: `sm:` 640 px ou `md:` 768 px) mantendo o botão travado para não esticar.
-  - Medição na página inicial real (`/`, Playwright CLI, rastreio bloqueado):
-    - **Altura da capa:** `480 px` (`320×640`), `484 px` (`360×780`), `492 px` (`390×844`) — antes `1103 / 1123 / 1156 px` (−56% a −57%); `498 px` (`600×800`); `501 px` (`768×1024`); `945 px` (`1366×768`) e `1080 px` (`1920×1080`, intacto).
-    - **Título expressivo:** escala fluida de `50 px` (320 px), `52 px` (360 px), `57 px` (390 px) até `72 px` (600 e 768 px), mantendo `convertem.` em 1 linha sem quebra; `110 px` no computador (intacto).
-    - **1ª tela completa:** 100% acima da dobra em `320`, `360`, `390`, `600` e `768 px`.
-    - **Ritmo vertical 100% simétrico:** exatamente `20 px` nos 7 intervalos (menu → título → texto → botão → `Ver projetos` → linha divisória → faixa `+30` → fim da capa).
-    - **Largura máxima:** já definida em `1200 px` (`.layout-container`, com `768 px` em textos corridos de `/privacidade` e `#faq`); validar em todas as próximas seções.
-    - **Qualidade:** `1` único `<h1>` na página, `overflowX = 0` em todas as 7 larguras, toque `48 px` / `44 px` sem sobreposição, menor contraste no celular/telas médias `5,68:1` (`>= 4,5:1`), `tsc --noEmit` sem erros.
-  - Prévia temporária `src/app/preview-hero/page.tsx` (~25 KB): **apagada** em 30/12/2026 após aprovação.
 - **Selo "Mais escolhido"** no cartão da página única: confirmar se é verdade ou trocar por "Para começar".
+- **Área de toque no cabeçalho/rodapé:** ampliar `Abrir menu` (`32 px` → `44 px`) e avaliar o link `Privacidade` no rodapé se o Richard quiser.
