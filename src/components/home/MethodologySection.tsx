@@ -9,13 +9,13 @@ export function MethodologySection() {
     const { ref: codeRef, isIntersecting: isCodeVisible } = useIntersectionObserver({ threshold: 0.2 });
 
     return (
-        <section className="py-24 relative overflow-hidden bg-background-deep border-t border-white/5">
-            <div className="layout-container grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <section className="py-16 md:py-24 relative overflow-hidden bg-background-deep border-t border-white/5">
+            <div className="layout-container grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
                 {/* Text Content */}
                 <div
                     ref={textRef}
-                    className={`flex flex-col gap-6 transition-all duration-700 ease-out ${isTextVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
+                    className={`flex flex-col gap-5 transition-all duration-700 ease-out ${isTextVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
                         }`}
                 >
                     <SectionEyebrow number="03" className="self-start">Método</SectionEyebrow>
