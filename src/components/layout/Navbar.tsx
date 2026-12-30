@@ -65,7 +65,7 @@ export function Navbar() {
 
                 {/* Mobile Menu Toggle */}
                 <button
-                    className="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded"
+                    className="md:hidden -my-1.5 -mr-1.5 flex flex-col justify-center items-center w-11 h-11 space-y-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded"
                     onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                     aria-expanded={isMobileMenuOpen}
                     aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
