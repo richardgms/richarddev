@@ -9,10 +9,10 @@ export function FAQSection() {
     const { ref, isIntersecting } = useIntersectionObserver({ threshold: 0.1 });
 
     return (
-        <section id="faq" className="py-24 bg-background-deep relative border-t border-white/5">
+        <section id="faq" className="py-16 md:py-24 bg-background-deep relative border-t border-white/5">
             <div className="layout-container max-w-3xl">
                 <div
-                    className={`text-center mb-16 flex flex-col items-center transition-all duration-700 ease-out ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+                    className={`text-center mb-10 md:mb-16 flex flex-col items-center transition-all duration-700 ease-out ${isIntersecting ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                         }`}
                 >
                     <SectionEyebrow number="05" className="mb-5">Dúvidas</SectionEyebrow>
