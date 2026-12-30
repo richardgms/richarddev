@@ -6,13 +6,13 @@ export function Footer() {
     const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="w-full bg-background-deep border-t border-white/5 pt-16 pb-8" aria-labelledby="footer-heading">
+        <footer className="w-full bg-background-deep border-t border-white/5 py-16" aria-labelledby="footer-heading">
             <h2 id="footer-heading" className="sr-only">
                 Rodapé
             </h2>
             <div className="layout-container flex flex-col items-center">
                 {/* Superior */}
-                <div className="flex flex-col md:flex-row items-center justify-between w-full gap-8 mb-12">
+                <div className="flex flex-col md:flex-row items-center justify-between w-full gap-8 mb-8">
 
                     <div className="text-center md:text-left">
                         <Link href="/" className="inline-flex items-center gap-2.5 font-display text-xl md:text-2xl font-bold text-white tracking-tight mb-2">
