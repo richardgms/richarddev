@@ -78,10 +78,17 @@ Medição real no navegador em 390 px (cartão com `p-4` = 16 px) e 1366 px (car
 
 ## Em aberto (próxima etapa)
 
-- **Regra única de espaçamento para o restante do site:** opções 1 (recomendada — equilibrada), 2 (compacta) e 3 (conservadora) apresentadas ao Richard; aguardando escolha.
-- **Capa (`HeroSection`) no celular e telas médias — aplicada e validada (29/12/2026):**
+- **Regra única de espaçamento para o restante do site — APROVADA Opção 1 (Equilibrada) em 30/12/2026:**
+  - Respiro das seções: `64 px` (`py-16`) no celular e `96 px` (`md:py-24`) no computador (incluindo Contato, igualando às demais).
+  - Selo → título: sempre `20 px` (`mb-5` / `gap-5`, inclusive em Método).
+  - Título → conteúdo: `40 px` (`mb-10`) no celular e `64 px` (`md:mb-16`) no computador.
+  - Cartões: `24 px` (`gap-6` / `p-6`) no celular e `32 px` (`md:gap-8` / `md:p-8`) no computador (tirando o aperto interno de Serviços no celular).
+  - Margens laterais e largura máxima: corrigir Contato (`w-full` anulando `.layout-container`) e Privacidade (`layout-container max-w-3xl` sem `px-4` extra), garantindo `1200 px` geral e `768 px` em textos corridos em todas as seções.
+  - Regra geral do Richard gravada no SB (`estilo/Simetria de espaçamento e largura máxima em sites.md`): simetria antes e depois de cada bloco/divisória, área de toque de 44 px sem buraco visual, largura máxima obrigatória e título com destaque real.
+- **Capa (`HeroSection`) no celular e telas médias — aplicada e validada (29/12/2026; ajuste fino pendente no breakpoint):**
   - Direção aprovada pelo Richard: abre direto em `Sites que convertem.` (sem rótulo técnico nem linha repetitiva em itálico), texto curto focado em páginas únicas, institucionais e WhatsApp, botão `Solicitar orçamento` + `Ver projetos`, linha divisória e faixa aberta com foto redonda, `+30 projetos entregues` e `Atendo todo o Brasil, à distância` (sem repetir o nome já presente no menu).
-  - Alinhamento híbrido (Opção 1): alinhado à esquerda no celular em pé (`< 480 px`), centralizado num bloco compacto com botão em tamanho natural em telas médias (`480–1023 px`) e computador (`1024 px+`) 100% intacto.
+  - Alinhamento híbrido (Opção 1): esquerda `< 480 px`, centralizado `480–1023 px`, computador (`1024 px+`) 100% intacto.
+  - **Pendência levantada pelo Richard (30/12/2026):** *"no mobile, não parece estar alinhado à esquerda"*. Causa provável: o corte em `480 px` (`min-[480px]:items-center`) centraliza cedo demais em celulares largos/dobráveis ou telas com largura CSS entre ~480 e 639 px. Conferir no próximo chat qual largura o aparelho dele reporta e subir o corte de centralização (ex.: `sm:` 640 px ou `md:` 768 px) mantendo o botão travado para não esticar.
   - Medição na página inicial real (`/`, Playwright CLI, rastreio bloqueado):
     - **Altura da capa:** `480 px` (`320×640`), `484 px` (`360×780`), `492 px` (`390×844`) — antes `1103 / 1123 / 1156 px` (−56% a −57%); `498 px` (`600×800`); `501 px` (`768×1024`); `945 px` (`1366×768`) e `1080 px` (`1920×1080`, intacto).
     - **Título expressivo:** escala fluida de `50 px` (320 px), `52 px` (360 px), `57 px` (390 px) até `72 px` (600 e 768 px), mantendo `convertem.` em 1 linha sem quebra; `110 px` no computador (intacto).
@@ -89,5 +96,5 @@ Medição real no navegador em 390 px (cartão com `p-4` = 16 px) e 1366 px (car
     - **Ritmo vertical 100% simétrico:** exatamente `20 px` nos 7 intervalos (menu → título → texto → botão → `Ver projetos` → linha divisória → faixa `+30` → fim da capa).
     - **Largura máxima:** já definida em `1200 px` (`.layout-container`, com `768 px` em textos corridos de `/privacidade` e `#faq`); validar em todas as próximas seções.
     - **Qualidade:** `1` único `<h1>` na página, `overflowX = 0` em todas as 7 larguras, toque `48 px` / `44 px` sem sobreposição, menor contraste no celular/telas médias `5,68:1` (`>= 4,5:1`), `tsc --noEmit` sem erros.
-  - Prévia temporária `src/app/preview-hero/page.tsx` (~25 KB, não comitada): aguardando ok do Richard para apagar.
+  - Prévia temporária `src/app/preview-hero/page.tsx` (~25 KB): **apagada** em 30/12/2026 após aprovação.
 - **Selo "Mais escolhido"** no cartão da página única: confirmar se é verdade ou trocar por "Para começar".
