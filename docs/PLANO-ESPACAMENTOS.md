@@ -83,9 +83,11 @@ Medição real no navegador em 390 px (cartão com `p-4` = 16 px) e 1366 px (car
   - Direção aprovada pelo Richard: abre direto em `Sites que convertem.` (sem rótulo técnico nem linha repetitiva em itálico), texto curto focado em páginas únicas, institucionais e WhatsApp, botão `Solicitar orçamento` + `Ver projetos`, linha divisória e faixa aberta com foto redonda, `+30 projetos entregues` e `Atendo todo o Brasil, à distância` (sem repetir o nome já presente no menu).
   - Alinhamento híbrido (Opção 1): alinhado à esquerda no celular em pé (`< 480 px`), centralizado num bloco compacto com botão em tamanho natural em telas médias (`480–1023 px`) e computador (`1024 px+`) 100% intacto.
   - Medição na página inicial real (`/`, Playwright CLI, rastreio bloqueado):
-    - **Altura da capa:** `479 px` em `320×640`, `360×780` e `390×844` (antes `1103 / 1123 / 1156 px`, −56% a −59%); `484 px` em `600×800`; `510 px` em `768×1024`; `945 px` em `1366×768` e `1080 px` em `1920×1080` (intacto).
+    - **Altura da capa:** `480 px` (`320×640`), `484 px` (`360×780`), `492 px` (`390×844`) — antes `1103 / 1123 / 1156 px` (−56% a −57%); `498 px` (`600×800`); `501 px` (`768×1024`); `945 px` (`1366×768`) e `1080 px` (`1920×1080`, intacto).
+    - **Título expressivo:** escala fluida de `50 px` (320 px), `52 px` (360 px), `57 px` (390 px) até `72 px` (600 e 768 px), mantendo `convertem.` em 1 linha sem quebra; `110 px` no computador (intacto).
     - **1ª tela completa:** 100% acima da dobra em `320`, `360`, `390`, `600` e `768 px`.
-    - **Ritmo vertical uniforme:** exatamente `20 px` entre título → texto → botão → `Ver projetos` → linha divisória → faixa `+30`.
+    - **Ritmo vertical 100% simétrico:** exatamente `20 px` nos 7 intervalos (menu → título → texto → botão → `Ver projetos` → linha divisória → faixa `+30` → fim da capa).
+    - **Largura máxima:** já definida em `1200 px` (`.layout-container`, com `768 px` em textos corridos de `/privacidade` e `#faq`); validar em todas as próximas seções.
     - **Qualidade:** `1` único `<h1>` na página, `overflowX = 0` em todas as 7 larguras, toque `48 px` / `44 px` sem sobreposição, menor contraste no celular/telas médias `5,68:1` (`>= 4,5:1`), `tsc --noEmit` sem erros.
   - Prévia temporária `src/app/preview-hero/page.tsx` (~25 KB, não comitada): aguardando ok do Richard para apagar.
 - **Selo "Mais escolhido"** no cartão da página única: confirmar se é verdade ou trocar por "Para começar".

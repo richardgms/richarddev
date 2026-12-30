@@ -33,7 +33,7 @@ export function HeroSection() {
     return (
         <section
             id="home"
-            className="relative flex items-center pt-[84px] pb-8 min-[480px]:pt-[96px] min-[480px]:pb-12 lg:min-h-[100dvh] lg:pt-24 lg:pb-16 overflow-hidden bg-background-base hero-va"
+            className="relative flex items-center pt-[85px] pb-5 lg:min-h-[100dvh] lg:pt-24 lg:pb-16 overflow-hidden bg-background-base hero-va"
         >
             {/* Background grid + radial gradients (Variant A) */}
             <div className="hero-va-bg" aria-hidden="true" />
@@ -51,7 +51,7 @@ export function HeroSection() {
                         </div>
 
                         {/* Headline (único h1 da página) */}
-                        <h1 className="font-display font-extrabold text-white tracking-[-0.04em] leading-[0.94] lg:leading-[0.9] text-[44px] sm:text-[56px] lg:text-7xl xl:text-[110px] m-0">
+                        <h1 className="font-display font-extrabold text-white tracking-[-0.04em] leading-[0.94] lg:leading-[0.9] text-[clamp(50px,14.5vw,72px)] lg:text-7xl xl:text-[110px] m-0">
                             <span className="hidden lg:block font-secondary italic font-medium tracking-[-0.01em] leading-[1.1] text-text-secondary text-[0.42em] mb-3.5">
                                 Design premium de alta conversão&nbsp;—
                             </span>
