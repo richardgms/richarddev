@@ -41,8 +41,8 @@ export function HeroSection() {
 
             <div className="layout-container relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-[1fr_minmax(380px,480px)] gap-10 lg:gap-20 items-center">
-                    {/* Copy column: esquerda no celular (<480px), centralizado em telas médias (480–1023px), 2 colunas no computador (1024px+) */}
-                    <div className="flex flex-col gap-5 min-[480px]:items-center min-[480px]:text-center min-[480px]:max-w-[540px] min-[480px]:mx-auto lg:items-start lg:text-left lg:max-w-none lg:mx-0 lg:gap-8 motion-safe:animate-[riseIn_0.8s_ease-out]">
+                    {/* Copy column: esquerda no celular (<640px), centralizado em telas médias (640–1023px), 2 colunas no computador (1024px+) */}
+                    <div className="flex flex-col gap-5 sm:items-center sm:text-center sm:max-w-[540px] sm:mx-auto lg:items-start lg:text-left lg:max-w-none lg:mx-0 lg:gap-8 motion-safe:animate-[riseIn_0.8s_ease-out]">
                         {/* Issue / eyebrow — somente computador */}
                         <div className="hidden lg:flex items-center gap-3.5 font-mono text-[11px] uppercase tracking-[0.2em] text-text-muted">
                             <span className="text-brand-text font-semibold">FULLSTACK &amp; IA</span>
@@ -75,18 +75,18 @@ export function HeroSection() {
                         </p>
 
                         {/* CTAs */}
-                        <div className="flex flex-col gap-5 w-full min-[480px]:items-center lg:w-auto lg:flex-row lg:items-center lg:gap-4 lg:mt-1">
+                        <div className="flex flex-col gap-5 w-full sm:items-center lg:w-auto lg:flex-row lg:items-center lg:gap-4 lg:mt-1">
                             <Button
                                 href="#contato"
                                 size="lg"
-                                className="group w-full min-[480px]:w-auto min-[480px]:px-8 justify-center rounded-full min-h-[48px] px-6 text-[15px] lg:text-base"
+                                className="group w-full min-[480px]:w-auto min-[480px]:self-start sm:self-center lg:self-auto min-[480px]:px-8 justify-center rounded-full min-h-[48px] px-6 text-[15px] lg:text-base"
                             >
                                 <span>Solicitar orçamento</span>
                                 {arrowIcon}
                             </Button>
                             <a
                                 href="#portfolio"
-                                className="group self-start min-[480px]:self-center lg:self-auto -my-[15px] py-[15px] lg:-my-3.5 lg:py-3.5 inline-flex items-center gap-1.5 font-mono text-xs leading-[14px] lg:leading-normal uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
+                                className="group self-start sm:self-center lg:self-auto -my-[15px] py-[15px] lg:-my-3.5 lg:py-3.5 inline-flex items-center gap-1.5 font-mono text-xs leading-[14px] lg:leading-normal uppercase tracking-[0.1em] text-text-secondary hover:text-white transition-colors"
                             >
                                 <span>Ver projetos</span>
                                 {smallArrowIcon}
@@ -94,7 +94,7 @@ export function HeroSection() {
                         </div>
 
                         {/* Faixa aberta de confiança — celular e telas médias (sem caixinha e sem repetir o nome do menu) */}
-                        <div className="lg:hidden w-full pt-5 border-t border-white/10 flex items-center gap-3.5 min-[480px]:justify-center">
+                        <div className="lg:hidden w-full pt-5 border-t border-white/10 flex items-center gap-3.5 sm:justify-center">
                             <div className="relative w-12 h-12 shrink-0 rounded-full overflow-hidden bg-background-deep border border-brand-text/45">
                                 <Image
                                     src="/assets/images/profile.webp"
@@ -106,7 +106,7 @@ export function HeroSection() {
                                     style={{ filter: 'contrast(1.05) saturate(0.9)' }}
                                 />
                             </div>
-                            <div className="min-w-0 flex-1 min-[480px]:flex-initial text-left">
+                            <div className="min-w-0 flex-1 sm:flex-initial text-left">
                                 <p className="font-display font-bold text-[16px] leading-snug text-white m-0">
                                     <span className="font-extrabold">
                                         <span className="text-brand-text">+</span>30
