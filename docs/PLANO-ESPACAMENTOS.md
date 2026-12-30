@@ -95,9 +95,9 @@ Testado em `http://localhost:3005` (`/` e `/privacidade`) em **320, 390, 600, 76
 - **Sobra lateral (`overflowX`):** `0 px` em todas as 7 larguras (início e `/privacidade`).
 - **Capa no celular/telas médias (alinhamento aprovado em 30/12/2026):** esquerda em `< 640 px` (botão travado em `229 px` a partir de `480 px` para não esticar em celulares largos); centralizado em `640–1023 px`; computador (`1024 px+`) intacto.
 - **Contraste medido (390 px):** texto secundário sobre fundo base `8,33:1` e sobre cartão `7,67:1`; `brand-text` sobre base `5,72:1`; texto suave no rodapé `5,51:1` (todos `>= 4,5:1`).
-- **Pendências pequenas encontradas na medição de toque (390 px, fora do escopo desta etapa):** botão `Abrir menu` (`32 × 32 px`), logo `Richard Gomes.` (`36 px` no topo / `30 px` no rodapé) e link inline `Privacidade` no rodapé (`15 px`).
+- **Pendências pequenas encontradas na medição de toque (390 px):** botão `Abrir menu` corrigido para `44 × 44 px` sem alterar altura do menu (`65 px`); permanecem apenas logo `Richard Gomes.` (`36 px` no topo / `30 px` no rodapé) e link inline `Privacidade` no rodapé (`15 px`).
 
-## Em aberto (próxima etapa)
+## Decisões encerradas
 
-- **Selo "Mais escolhido"** no cartão da página única: confirmar se é verdade ou trocar por "Para começar".
-- **Área de toque no cabeçalho/rodapé:** ampliar `Abrir menu` (`32 px` → `44 px`) e avaliar o link `Privacidade` no rodapé se o Richard quiser.
+- **Selo "Mais Escolhido"** no cartão da página única: confirmado pelo Richard em 30/12/2026 como verdadeiro na prática — mantido.
+- **Área de toque do botão `Abrir menu`:** ampliada de `32 × 32 px` para `44 × 44 px` em 30/12/2026 (`Navbar.tsx`), mantendo a barra em `65 px`.
